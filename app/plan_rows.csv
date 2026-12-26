@@ -1,0 +1,1801 @@
+step,capacity,plan,patient,weight,fluid_gain_pct,passes_urine,potassium_load,week_given,treatment_hours,station_hours,risk,risk_under_one_rule
+1,397.5,One rule for everybody,P01,102,2.81,yes,28.4,4x2.5h,10.0,13.0,1.3818,1.3818
+1,397.5,One rule for everybody,P02,112,1.8,no,21.9,4x2.5h,10.0,13.0,0.7089,0.7089
+1,397.5,One rule for everybody,P03,59,0.68,yes,5.0,4x2.5h,10.0,13.0,0.0,0.0
+1,397.5,One rule for everybody,P04,92,1.44,yes,14.7,4x2.5h,10.0,13.0,0.0,0.0
+1,397.5,One rule for everybody,P05,110,1.13,yes,18.5,4x2.5h,10.0,13.0,0.064,0.064
+1,397.5,One rule for everybody,P06,93,0.51,yes,15.3,4x2.5h,10.0,13.0,0.0028,0.0028
+1,397.5,One rule for everybody,P07,73,3.0,no,28.9,4x2.5h,10.0,13.0,3.3062,3.3062
+1,397.5,One rule for everybody,P08,95,1.19,yes,11.4,4x2.5h,10.0,13.0,0.0,0.0
+1,397.5,One rule for everybody,P09,61,1.49,yes,25.7,4x2.5h,10.0,13.0,0.0,0.0
+1,397.5,One rule for everybody,P10,69,2.72,yes,21.3,4x2.5h,10.0,13.0,0.2466,0.2466
+1,397.5,One rule for everybody,P11,83,1.72,no,27.1,4x2.5h,10.0,13.0,0.4735,0.4735
+1,397.5,One rule for everybody,P12,89,2.25,no,32.0,4x2.5h,10.0,13.0,1.1603,1.1603
+1,397.5,One rule for everybody,P13,65,1.58,yes,12.1,4x2.5h,10.0,13.0,0.0,0.0
+1,397.5,One rule for everybody,P14,68,1.91,yes,26.5,4x2.5h,10.0,13.0,0.1439,0.1439
+1,397.5,One rule for everybody,P15,77,2.25,yes,20.8,4x2.5h,10.0,13.0,0.4215,0.4215
+1,397.5,One rule for everybody,P16,58,1.95,no,34.2,4x2.5h,10.0,13.0,0.643,0.643
+1,397.5,One rule for everybody,P17,94,1.26,no,30.5,4x2.5h,10.0,13.0,0.1543,0.1543
+1,397.5,One rule for everybody,P18,87,0.8,no,35.1,4x2.5h,10.0,13.0,0.0604,0.0604
+1,397.5,One rule for everybody,P19,85,2.68,no,24.0,4x2.5h,10.0,13.0,2.2056,2.2056
+1,397.5,One rule for everybody,P20,83,1.36,yes,10.5,4x2.5h,10.0,13.0,0.0,0.0
+1,397.5,One rule for everybody,P21,60,0.86,yes,20.7,4x2.5h,10.0,13.0,0.0,0.0
+1,397.5,One rule for everybody,P22,61,1.72,no,19.7,4x2.5h,10.0,13.0,0.3701,0.3701
+1,397.5,One rule for everybody,P23,95,1.84,yes,5.2,4x2.5h,10.0,13.0,0.0275,0.0275
+1,397.5,One rule for everybody,P24,92,1.6,no,35.9,4x2.5h,10.0,13.0,0.3259,0.3259
+1,397.5,One rule for everybody,P25,76,2.75,no,35.5,4x2.5h,10.0,13.0,2.4011,2.4011
+1,397.5,One rule for everybody,P26,92,0.5,yes,16.3,4x2.5h,10.0,13.0,0.0,0.0
+1,397.5,One rule for everybody,P27,98,0.95,yes,12.6,4x2.5h,10.0,13.0,0.0,0.0
+1,397.5,One rule for everybody,P28,47,2.0,no,29.3,4x2.5h,10.0,13.0,1.0079,1.0079
+1,397.5,One rule for everybody,P29,56,2.08,yes,18.2,4x2.5h,10.0,13.0,0.0,0.0
+1,397.5,One rule for everybody,P30,82,2.17,no,27.2,4x2.5h,10.0,13.0,1.0171,1.0171
+1,397.5,Priced plan,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,1.3818
+1,397.5,Priced plan,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,0.7089
+1,397.5,Priced plan,P03,59,0.68,yes,5.0,2x3h,6.0,7.5,0.0,0.0
+1,397.5,Priced plan,P04,92,1.44,yes,14.7,2x4h,8.0,9.5,0.0,0.0
+1,397.5,Priced plan,P05,110,1.13,yes,18.5,4x3h,12.0,15.0,0.0,0.064
+1,397.5,Priced plan,P06,93,0.51,yes,15.3,3x4h,12.0,14.25,0.0,0.0028
+1,397.5,Priced plan,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,3.3062
+1,397.5,Priced plan,P08,95,1.19,yes,11.4,3x3h,9.0,11.25,0.0,0.0
+1,397.5,Priced plan,P09,61,1.49,yes,25.7,3x3.5h,10.5,12.75,0.0,0.0
+1,397.5,Priced plan,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.2466
+1,397.5,Priced plan,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,0.4735
+1,397.5,Priced plan,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,1.1603
+1,397.5,Priced plan,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+1,397.5,Priced plan,P14,68,1.91,yes,26.5,4x3h,12.0,15.0,0.0,0.1439
+1,397.5,Priced plan,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,0.4215
+1,397.5,Priced plan,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,0.643
+1,397.5,Priced plan,P17,94,1.26,no,30.5,4x3h,12.0,15.0,0.0342,0.1543
+1,397.5,Priced plan,P18,87,0.8,no,35.1,4x3h,12.0,15.0,0.0,0.0604
+1,397.5,Priced plan,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,2.2056
+1,397.5,Priced plan,P20,83,1.36,yes,10.5,3x3.5h,10.5,12.75,0.0,0.0
+1,397.5,Priced plan,P21,60,0.86,yes,20.7,3x3h,9.0,11.25,0.0,0.0
+1,397.5,Priced plan,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,0.3701
+1,397.5,Priced plan,P23,95,1.84,yes,5.2,3x4h,12.0,14.25,0.0,0.0275
+1,397.5,Priced plan,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,0.3259
+1,397.5,Priced plan,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,2.4011
+1,397.5,Priced plan,P26,92,0.5,yes,16.3,2x4h,8.0,9.5,0.0,0.0
+1,397.5,Priced plan,P27,98,0.95,yes,12.6,2x3h,6.0,7.5,0.0,0.0
+1,397.5,Priced plan,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,1.0079
+1,397.5,Priced plan,P29,56,2.08,yes,18.2,2x4h,8.0,9.5,0.0,0.0
+1,397.5,Priced plan,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,1.0171
+1,397.5,Priced plan inside a floor,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,1.3818
+1,397.5,Priced plan inside a floor,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,0.7089
+1,397.5,Priced plan inside a floor,P03,59,0.68,yes,5.0,2x3h,6.0,7.5,0.0,0.0
+1,397.5,Priced plan inside a floor,P04,92,1.44,yes,14.7,2x4h,8.0,9.5,0.0,0.0
+1,397.5,Priced plan inside a floor,P05,110,1.13,yes,18.5,4x3h,12.0,15.0,0.0,0.064
+1,397.5,Priced plan inside a floor,P06,93,0.51,yes,15.3,3x4h,12.0,14.25,0.0,0.0028
+1,397.5,Priced plan inside a floor,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,3.3062
+1,397.5,Priced plan inside a floor,P08,95,1.19,yes,11.4,3x3h,9.0,11.25,0.0,0.0
+1,397.5,Priced plan inside a floor,P09,61,1.49,yes,25.7,3x3.5h,10.5,12.75,0.0,0.0
+1,397.5,Priced plan inside a floor,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.2466
+1,397.5,Priced plan inside a floor,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,0.4735
+1,397.5,Priced plan inside a floor,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,1.1603
+1,397.5,Priced plan inside a floor,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+1,397.5,Priced plan inside a floor,P14,68,1.91,yes,26.5,4x3h,12.0,15.0,0.0,0.1439
+1,397.5,Priced plan inside a floor,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,0.4215
+1,397.5,Priced plan inside a floor,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,0.643
+1,397.5,Priced plan inside a floor,P17,94,1.26,no,30.5,4x3h,12.0,15.0,0.0342,0.1543
+1,397.5,Priced plan inside a floor,P18,87,0.8,no,35.1,4x3h,12.0,15.0,0.0,0.0604
+1,397.5,Priced plan inside a floor,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,2.2056
+1,397.5,Priced plan inside a floor,P20,83,1.36,yes,10.5,3x3.5h,10.5,12.75,0.0,0.0
+1,397.5,Priced plan inside a floor,P21,60,0.86,yes,20.7,3x3h,9.0,11.25,0.0,0.0
+1,397.5,Priced plan inside a floor,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,0.3701
+1,397.5,Priced plan inside a floor,P23,95,1.84,yes,5.2,3x4h,12.0,14.25,0.0,0.0275
+1,397.5,Priced plan inside a floor,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,0.3259
+1,397.5,Priced plan inside a floor,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,2.4011
+1,397.5,Priced plan inside a floor,P26,92,0.5,yes,16.3,2x4h,8.0,9.5,0.0,0.0
+1,397.5,Priced plan inside a floor,P27,98,0.95,yes,12.6,2x3h,6.0,7.5,0.0,0.0
+1,397.5,Priced plan inside a floor,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,1.0079
+1,397.5,Priced plan inside a floor,P29,56,2.08,yes,18.2,2x4h,8.0,9.5,0.0,0.0
+1,397.5,Priced plan inside a floor,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,1.0171
+2,392.8,One rule for everybody,P01,102,2.81,yes,28.4,4x2.5h,10.0,13.0,1.3818,1.3818
+2,392.8,One rule for everybody,P02,112,1.8,no,21.9,4x2.5h,10.0,13.0,0.7089,0.7089
+2,392.8,One rule for everybody,P03,59,0.68,yes,5.0,4x2.5h,10.0,13.0,0.0,0.0
+2,392.8,One rule for everybody,P04,92,1.44,yes,14.7,4x2.5h,10.0,13.0,0.0,0.0
+2,392.8,One rule for everybody,P05,110,1.13,yes,18.5,4x2.5h,10.0,13.0,0.064,0.064
+2,392.8,One rule for everybody,P06,93,0.51,yes,15.3,4x2.5h,10.0,13.0,0.0028,0.0028
+2,392.8,One rule for everybody,P07,73,3.0,no,28.9,4x2.5h,10.0,13.0,3.3062,3.3062
+2,392.8,One rule for everybody,P08,95,1.19,yes,11.4,4x2.5h,10.0,13.0,0.0,0.0
+2,392.8,One rule for everybody,P09,61,1.49,yes,25.7,4x2.5h,10.0,13.0,0.0,0.0
+2,392.8,One rule for everybody,P10,69,2.72,yes,21.3,4x2.5h,10.0,13.0,0.2466,0.2466
+2,392.8,One rule for everybody,P11,83,1.72,no,27.1,4x2.5h,10.0,13.0,0.4735,0.4735
+2,392.8,One rule for everybody,P12,89,2.25,no,32.0,4x2.5h,10.0,13.0,1.1603,1.1603
+2,392.8,One rule for everybody,P13,65,1.58,yes,12.1,4x2.5h,10.0,13.0,0.0,0.0
+2,392.8,One rule for everybody,P14,68,1.91,yes,26.5,4x2.5h,10.0,13.0,0.1439,0.1439
+2,392.8,One rule for everybody,P15,77,2.25,yes,20.8,4x2.5h,10.0,13.0,0.4215,0.4215
+2,392.8,One rule for everybody,P16,58,1.95,no,34.2,4x2.5h,10.0,13.0,0.643,0.643
+2,392.8,One rule for everybody,P17,94,1.26,no,30.5,4x2.5h,10.0,13.0,0.1543,0.1543
+2,392.8,One rule for everybody,P18,87,0.8,no,35.1,4x2.5h,10.0,13.0,0.0604,0.0604
+2,392.8,One rule for everybody,P19,85,2.68,no,24.0,4x2.5h,10.0,13.0,2.2056,2.2056
+2,392.8,One rule for everybody,P20,83,1.36,yes,10.5,4x2.5h,10.0,13.0,0.0,0.0
+2,392.8,One rule for everybody,P21,60,0.86,yes,20.7,4x2.5h,10.0,13.0,0.0,0.0
+2,392.8,One rule for everybody,P22,61,1.72,no,19.7,4x2.5h,10.0,13.0,0.3701,0.3701
+2,392.8,One rule for everybody,P23,95,1.84,yes,5.2,4x2.5h,10.0,13.0,0.0275,0.0275
+2,392.8,One rule for everybody,P24,92,1.6,no,35.9,4x2.5h,10.0,13.0,0.3259,0.3259
+2,392.8,One rule for everybody,P25,76,2.75,no,35.5,4x2.5h,10.0,13.0,2.4011,2.4011
+2,392.8,One rule for everybody,P26,92,0.5,yes,16.3,4x2.5h,10.0,13.0,0.0,0.0
+2,392.8,One rule for everybody,P27,98,0.95,yes,12.6,4x2.5h,10.0,13.0,0.0,0.0
+2,392.8,One rule for everybody,P28,47,2.0,no,29.3,4x2.5h,10.0,13.0,1.0079,1.0079
+2,392.8,One rule for everybody,P29,56,2.08,yes,18.2,4x2.5h,10.0,13.0,0.0,0.0
+2,392.8,One rule for everybody,P30,82,2.17,no,27.2,4x2.5h,10.0,13.0,1.0171,1.0171
+2,392.8,Priced plan,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,1.3818
+2,392.8,Priced plan,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,0.7089
+2,392.8,Priced plan,P03,59,0.68,yes,5.0,2x3h,6.0,7.5,0.0,0.0
+2,392.8,Priced plan,P04,92,1.44,yes,14.7,2x4h,8.0,9.5,0.0,0.0
+2,392.8,Priced plan,P05,110,1.13,yes,18.5,4x3h,12.0,15.0,0.0,0.064
+2,392.8,Priced plan,P06,93,0.51,yes,15.3,3x4h,12.0,14.25,0.0,0.0028
+2,392.8,Priced plan,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,3.3062
+2,392.8,Priced plan,P08,95,1.19,yes,11.4,3x3h,9.0,11.25,0.0,0.0
+2,392.8,Priced plan,P09,61,1.49,yes,25.7,2x4.5h,9.0,10.5,0.0021,0.0
+2,392.8,Priced plan,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.2466
+2,392.8,Priced plan,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,0.4735
+2,392.8,Priced plan,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,1.1603
+2,392.8,Priced plan,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+2,392.8,Priced plan,P14,68,1.91,yes,26.5,4x3h,12.0,15.0,0.0,0.1439
+2,392.8,Priced plan,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,0.4215
+2,392.8,Priced plan,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,0.643
+2,392.8,Priced plan,P17,94,1.26,no,30.5,4x3h,12.0,15.0,0.0342,0.1543
+2,392.8,Priced plan,P18,87,0.8,no,35.1,4x3h,12.0,15.0,0.0,0.0604
+2,392.8,Priced plan,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,2.2056
+2,392.8,Priced plan,P20,83,1.36,yes,10.5,3x3.5h,10.5,12.75,0.0,0.0
+2,392.8,Priced plan,P21,60,0.86,yes,20.7,3x3h,9.0,11.25,0.0,0.0
+2,392.8,Priced plan,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,0.3701
+2,392.8,Priced plan,P23,95,1.84,yes,5.2,3x4h,12.0,14.25,0.0,0.0275
+2,392.8,Priced plan,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,0.3259
+2,392.8,Priced plan,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,2.4011
+2,392.8,Priced plan,P26,92,0.5,yes,16.3,3x2h,6.0,8.25,0.0,0.0
+2,392.8,Priced plan,P27,98,0.95,yes,12.6,2x3h,6.0,7.5,0.0,0.0
+2,392.8,Priced plan,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,1.0079
+2,392.8,Priced plan,P29,56,2.08,yes,18.2,3x2h,6.0,8.25,0.0,0.0
+2,392.8,Priced plan,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,1.0171
+2,392.8,Priced plan inside a floor,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,1.3818
+2,392.8,Priced plan inside a floor,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,0.7089
+2,392.8,Priced plan inside a floor,P03,59,0.68,yes,5.0,2x3h,6.0,7.5,0.0,0.0
+2,392.8,Priced plan inside a floor,P04,92,1.44,yes,14.7,2x4h,8.0,9.5,0.0,0.0
+2,392.8,Priced plan inside a floor,P05,110,1.13,yes,18.5,4x3h,12.0,15.0,0.0,0.064
+2,392.8,Priced plan inside a floor,P06,93,0.51,yes,15.3,3x4h,12.0,14.25,0.0,0.0028
+2,392.8,Priced plan inside a floor,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,3.3062
+2,392.8,Priced plan inside a floor,P08,95,1.19,yes,11.4,3x3h,9.0,11.25,0.0,0.0
+2,392.8,Priced plan inside a floor,P09,61,1.49,yes,25.7,2x4.5h,9.0,10.5,0.0021,0.0
+2,392.8,Priced plan inside a floor,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.2466
+2,392.8,Priced plan inside a floor,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,0.4735
+2,392.8,Priced plan inside a floor,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,1.1603
+2,392.8,Priced plan inside a floor,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+2,392.8,Priced plan inside a floor,P14,68,1.91,yes,26.5,4x3h,12.0,15.0,0.0,0.1439
+2,392.8,Priced plan inside a floor,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,0.4215
+2,392.8,Priced plan inside a floor,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,0.643
+2,392.8,Priced plan inside a floor,P17,94,1.26,no,30.5,4x3h,12.0,15.0,0.0342,0.1543
+2,392.8,Priced plan inside a floor,P18,87,0.8,no,35.1,4x3h,12.0,15.0,0.0,0.0604
+2,392.8,Priced plan inside a floor,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,2.2056
+2,392.8,Priced plan inside a floor,P20,83,1.36,yes,10.5,3x3.5h,10.5,12.75,0.0,0.0
+2,392.8,Priced plan inside a floor,P21,60,0.86,yes,20.7,3x3h,9.0,11.25,0.0,0.0
+2,392.8,Priced plan inside a floor,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,0.3701
+2,392.8,Priced plan inside a floor,P23,95,1.84,yes,5.2,3x4h,12.0,14.25,0.0,0.0275
+2,392.8,Priced plan inside a floor,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,0.3259
+2,392.8,Priced plan inside a floor,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,2.4011
+2,392.8,Priced plan inside a floor,P26,92,0.5,yes,16.3,3x2h,6.0,8.25,0.0,0.0
+2,392.8,Priced plan inside a floor,P27,98,0.95,yes,12.6,2x3h,6.0,7.5,0.0,0.0
+2,392.8,Priced plan inside a floor,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,1.0079
+2,392.8,Priced plan inside a floor,P29,56,2.08,yes,18.2,3x2h,6.0,8.25,0.0,0.0
+2,392.8,Priced plan inside a floor,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,1.0171
+3,389.2,One rule for everybody,P01,102,2.81,yes,28.4,3x3.5h,10.5,12.75,2.3418,2.3418
+3,389.2,One rule for everybody,P02,112,1.8,no,21.9,3x3.5h,10.5,12.75,1.1043,1.1043
+3,389.2,One rule for everybody,P03,59,0.68,yes,5.0,3x3.5h,10.5,12.75,0.0,0.0
+3,389.2,One rule for everybody,P04,92,1.44,yes,14.7,3x3.5h,10.5,12.75,0.0,0.0
+3,389.2,One rule for everybody,P05,110,1.13,yes,18.5,3x3.5h,10.5,12.75,0.0703,0.0703
+3,389.2,One rule for everybody,P06,93,0.51,yes,15.3,3x3.5h,10.5,12.75,0.0249,0.0249
+3,389.2,One rule for everybody,P07,73,3.0,no,28.9,3x3.5h,10.5,12.75,4.7642,4.7642
+3,389.2,One rule for everybody,P08,95,1.19,yes,11.4,3x3.5h,10.5,12.75,0.0,0.0
+3,389.2,One rule for everybody,P09,61,1.49,yes,25.7,3x3.5h,10.5,12.75,0.0,0.0
+3,389.2,One rule for everybody,P10,69,2.72,yes,21.3,3x3.5h,10.5,12.75,0.4397,0.4397
+3,389.2,One rule for everybody,P11,83,1.72,no,27.1,3x3.5h,10.5,12.75,0.7912,0.7912
+3,389.2,One rule for everybody,P12,89,2.25,no,32.0,3x3.5h,10.5,12.75,2.0552,2.0552
+3,389.2,One rule for everybody,P13,65,1.58,yes,12.1,3x3.5h,10.5,12.75,0.0,0.0
+3,389.2,One rule for everybody,P14,68,1.91,yes,26.5,3x3.5h,10.5,12.75,0.277,0.277
+3,389.2,One rule for everybody,P15,77,2.25,yes,20.8,3x3.5h,10.5,12.75,0.729,0.729
+3,389.2,One rule for everybody,P16,58,1.95,no,34.2,3x3.5h,10.5,12.75,1.116,1.116
+3,389.2,One rule for everybody,P17,94,1.26,no,30.5,3x3.5h,10.5,12.75,0.1921,0.1921
+3,389.2,One rule for everybody,P18,87,0.8,no,35.1,3x3.5h,10.5,12.75,0.0784,0.0784
+3,389.2,One rule for everybody,P19,85,2.68,no,24.0,3x3.5h,10.5,12.75,3.5587,3.5587
+3,389.2,One rule for everybody,P20,83,1.36,yes,10.5,3x3.5h,10.5,12.75,0.0,0.0
+3,389.2,One rule for everybody,P21,60,0.86,yes,20.7,3x3.5h,10.5,12.75,0.0,0.0
+3,389.2,One rule for everybody,P22,61,1.72,no,19.7,3x3.5h,10.5,12.75,0.6424,0.6424
+3,389.2,One rule for everybody,P23,95,1.84,yes,5.2,3x3.5h,10.5,12.75,0.0373,0.0373
+3,389.2,One rule for everybody,P24,92,1.6,no,35.9,3x3.5h,10.5,12.75,0.5588,0.5588
+3,389.2,One rule for everybody,P25,76,2.75,no,35.5,3x3.5h,10.5,12.75,3.6755,3.6755
+3,389.2,One rule for everybody,P26,92,0.5,yes,16.3,3x3.5h,10.5,12.75,0.0,0.0
+3,389.2,One rule for everybody,P27,98,0.95,yes,12.6,3x3.5h,10.5,12.75,0.0,0.0
+3,389.2,One rule for everybody,P28,47,2.0,no,29.3,3x3.5h,10.5,12.75,1.8132,1.8132
+3,389.2,One rule for everybody,P29,56,2.08,yes,18.2,3x3.5h,10.5,12.75,0.0,0.0
+3,389.2,One rule for everybody,P30,82,2.17,no,27.2,3x3.5h,10.5,12.75,1.8124,1.8124
+3,389.2,Priced plan,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,2.3418
+3,389.2,Priced plan,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,1.1043
+3,389.2,Priced plan,P03,59,0.68,yes,5.0,2x3h,6.0,7.5,0.0,0.0
+3,389.2,Priced plan,P04,92,1.44,yes,14.7,2x4h,8.0,9.5,0.0,0.0
+3,389.2,Priced plan,P05,110,1.13,yes,18.5,3x4h,12.0,14.25,0.0017,0.0703
+3,389.2,Priced plan,P06,93,0.51,yes,15.3,4x2.5h,10.0,13.0,0.0028,0.0249
+3,389.2,Priced plan,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,4.7642
+3,389.2,Priced plan,P08,95,1.19,yes,11.4,3x3h,9.0,11.25,0.0,0.0
+3,389.2,Priced plan,P09,61,1.49,yes,25.7,2x4.5h,9.0,10.5,0.0021,0.0
+3,389.2,Priced plan,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.4397
+3,389.2,Priced plan,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,0.7912
+3,389.2,Priced plan,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,2.0552
+3,389.2,Priced plan,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+3,389.2,Priced plan,P14,68,1.91,yes,26.5,4x3h,12.0,15.0,0.0,0.277
+3,389.2,Priced plan,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,0.729
+3,389.2,Priced plan,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,1.116
+3,389.2,Priced plan,P17,94,1.26,no,30.5,4x3h,12.0,15.0,0.0342,0.1921
+3,389.2,Priced plan,P18,87,0.8,no,35.1,4x3h,12.0,15.0,0.0,0.0784
+3,389.2,Priced plan,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,3.5587
+3,389.2,Priced plan,P20,83,1.36,yes,10.5,3x3.5h,10.5,12.75,0.0,0.0
+3,389.2,Priced plan,P21,60,0.86,yes,20.7,3x2.5h,7.5,9.75,0.0072,0.0
+3,389.2,Priced plan,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,0.6424
+3,389.2,Priced plan,P23,95,1.84,yes,5.2,3x4h,12.0,14.25,0.0,0.0373
+3,389.2,Priced plan,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,0.5588
+3,389.2,Priced plan,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,3.6755
+3,389.2,Priced plan,P26,92,0.5,yes,16.3,3x2h,6.0,8.25,0.0,0.0
+3,389.2,Priced plan,P27,98,0.95,yes,12.6,2x3h,6.0,7.5,0.0,0.0
+3,389.2,Priced plan,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,1.8132
+3,389.2,Priced plan,P29,56,2.08,yes,18.2,3x2h,6.0,8.25,0.0,0.0
+3,389.2,Priced plan,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,1.8124
+3,389.2,Priced plan inside a floor,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,2.3418
+3,389.2,Priced plan inside a floor,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,1.1043
+3,389.2,Priced plan inside a floor,P03,59,0.68,yes,5.0,2x3h,6.0,7.5,0.0,0.0
+3,389.2,Priced plan inside a floor,P04,92,1.44,yes,14.7,2x4h,8.0,9.5,0.0,0.0
+3,389.2,Priced plan inside a floor,P05,110,1.13,yes,18.5,3x4h,12.0,14.25,0.0017,0.0703
+3,389.2,Priced plan inside a floor,P06,93,0.51,yes,15.3,4x2.5h,10.0,13.0,0.0028,0.0249
+3,389.2,Priced plan inside a floor,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,4.7642
+3,389.2,Priced plan inside a floor,P08,95,1.19,yes,11.4,3x3h,9.0,11.25,0.0,0.0
+3,389.2,Priced plan inside a floor,P09,61,1.49,yes,25.7,2x4.5h,9.0,10.5,0.0021,0.0
+3,389.2,Priced plan inside a floor,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.4397
+3,389.2,Priced plan inside a floor,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,0.7912
+3,389.2,Priced plan inside a floor,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,2.0552
+3,389.2,Priced plan inside a floor,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+3,389.2,Priced plan inside a floor,P14,68,1.91,yes,26.5,4x3h,12.0,15.0,0.0,0.277
+3,389.2,Priced plan inside a floor,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,0.729
+3,389.2,Priced plan inside a floor,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,1.116
+3,389.2,Priced plan inside a floor,P17,94,1.26,no,30.5,4x3h,12.0,15.0,0.0342,0.1921
+3,389.2,Priced plan inside a floor,P18,87,0.8,no,35.1,4x3h,12.0,15.0,0.0,0.0784
+3,389.2,Priced plan inside a floor,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,3.5587
+3,389.2,Priced plan inside a floor,P20,83,1.36,yes,10.5,3x3.5h,10.5,12.75,0.0,0.0
+3,389.2,Priced plan inside a floor,P21,60,0.86,yes,20.7,3x2.5h,7.5,9.75,0.0072,0.0
+3,389.2,Priced plan inside a floor,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,0.6424
+3,389.2,Priced plan inside a floor,P23,95,1.84,yes,5.2,3x4h,12.0,14.25,0.0,0.0373
+3,389.2,Priced plan inside a floor,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,0.5588
+3,389.2,Priced plan inside a floor,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,3.6755
+3,389.2,Priced plan inside a floor,P26,92,0.5,yes,16.3,3x2h,6.0,8.25,0.0,0.0
+3,389.2,Priced plan inside a floor,P27,98,0.95,yes,12.6,2x3h,6.0,7.5,0.0,0.0
+3,389.2,Priced plan inside a floor,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,1.8132
+3,389.2,Priced plan inside a floor,P29,56,2.08,yes,18.2,3x2h,6.0,8.25,0.0,0.0
+3,389.2,Priced plan inside a floor,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,1.8124
+4,388.5,One rule for everybody,P01,102,2.81,yes,28.4,3x3.5h,10.5,12.75,2.3418,2.3418
+4,388.5,One rule for everybody,P02,112,1.8,no,21.9,3x3.5h,10.5,12.75,1.1043,1.1043
+4,388.5,One rule for everybody,P03,59,0.68,yes,5.0,3x3.5h,10.5,12.75,0.0,0.0
+4,388.5,One rule for everybody,P04,92,1.44,yes,14.7,3x3.5h,10.5,12.75,0.0,0.0
+4,388.5,One rule for everybody,P05,110,1.13,yes,18.5,3x3.5h,10.5,12.75,0.0703,0.0703
+4,388.5,One rule for everybody,P06,93,0.51,yes,15.3,3x3.5h,10.5,12.75,0.0249,0.0249
+4,388.5,One rule for everybody,P07,73,3.0,no,28.9,3x3.5h,10.5,12.75,4.7642,4.7642
+4,388.5,One rule for everybody,P08,95,1.19,yes,11.4,3x3.5h,10.5,12.75,0.0,0.0
+4,388.5,One rule for everybody,P09,61,1.49,yes,25.7,3x3.5h,10.5,12.75,0.0,0.0
+4,388.5,One rule for everybody,P10,69,2.72,yes,21.3,3x3.5h,10.5,12.75,0.4397,0.4397
+4,388.5,One rule for everybody,P11,83,1.72,no,27.1,3x3.5h,10.5,12.75,0.7912,0.7912
+4,388.5,One rule for everybody,P12,89,2.25,no,32.0,3x3.5h,10.5,12.75,2.0552,2.0552
+4,388.5,One rule for everybody,P13,65,1.58,yes,12.1,3x3.5h,10.5,12.75,0.0,0.0
+4,388.5,One rule for everybody,P14,68,1.91,yes,26.5,3x3.5h,10.5,12.75,0.277,0.277
+4,388.5,One rule for everybody,P15,77,2.25,yes,20.8,3x3.5h,10.5,12.75,0.729,0.729
+4,388.5,One rule for everybody,P16,58,1.95,no,34.2,3x3.5h,10.5,12.75,1.116,1.116
+4,388.5,One rule for everybody,P17,94,1.26,no,30.5,3x3.5h,10.5,12.75,0.1921,0.1921
+4,388.5,One rule for everybody,P18,87,0.8,no,35.1,3x3.5h,10.5,12.75,0.0784,0.0784
+4,388.5,One rule for everybody,P19,85,2.68,no,24.0,3x3.5h,10.5,12.75,3.5587,3.5587
+4,388.5,One rule for everybody,P20,83,1.36,yes,10.5,3x3.5h,10.5,12.75,0.0,0.0
+4,388.5,One rule for everybody,P21,60,0.86,yes,20.7,3x3.5h,10.5,12.75,0.0,0.0
+4,388.5,One rule for everybody,P22,61,1.72,no,19.7,3x3.5h,10.5,12.75,0.6424,0.6424
+4,388.5,One rule for everybody,P23,95,1.84,yes,5.2,3x3.5h,10.5,12.75,0.0373,0.0373
+4,388.5,One rule for everybody,P24,92,1.6,no,35.9,3x3.5h,10.5,12.75,0.5588,0.5588
+4,388.5,One rule for everybody,P25,76,2.75,no,35.5,3x3.5h,10.5,12.75,3.6755,3.6755
+4,388.5,One rule for everybody,P26,92,0.5,yes,16.3,3x3.5h,10.5,12.75,0.0,0.0
+4,388.5,One rule for everybody,P27,98,0.95,yes,12.6,3x3.5h,10.5,12.75,0.0,0.0
+4,388.5,One rule for everybody,P28,47,2.0,no,29.3,3x3.5h,10.5,12.75,1.8132,1.8132
+4,388.5,One rule for everybody,P29,56,2.08,yes,18.2,3x3.5h,10.5,12.75,0.0,0.0
+4,388.5,One rule for everybody,P30,82,2.17,no,27.2,3x3.5h,10.5,12.75,1.8124,1.8124
+4,388.5,Priced plan,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,2.3418
+4,388.5,Priced plan,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,1.1043
+4,388.5,Priced plan,P03,59,0.68,yes,5.0,2x3h,6.0,7.5,0.0,0.0
+4,388.5,Priced plan,P04,92,1.44,yes,14.7,2x4h,8.0,9.5,0.0,0.0
+4,388.5,Priced plan,P05,110,1.13,yes,18.5,3x4h,12.0,14.25,0.0017,0.0703
+4,388.5,Priced plan,P06,93,0.51,yes,15.3,4x2.5h,10.0,13.0,0.0028,0.0249
+4,388.5,Priced plan,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,4.7642
+4,388.5,Priced plan,P08,95,1.19,yes,11.4,3x3h,9.0,11.25,0.0,0.0
+4,388.5,Priced plan,P09,61,1.49,yes,25.7,2x4.5h,9.0,10.5,0.0021,0.0
+4,388.5,Priced plan,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.4397
+4,388.5,Priced plan,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,0.7912
+4,388.5,Priced plan,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,2.0552
+4,388.5,Priced plan,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+4,388.5,Priced plan,P14,68,1.91,yes,26.5,4x3h,12.0,15.0,0.0,0.277
+4,388.5,Priced plan,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,0.729
+4,388.5,Priced plan,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,1.116
+4,388.5,Priced plan,P17,94,1.26,no,30.5,4x3h,12.0,15.0,0.0342,0.1921
+4,388.5,Priced plan,P18,87,0.8,no,35.1,4x3h,12.0,15.0,0.0,0.0784
+4,388.5,Priced plan,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,3.5587
+4,388.5,Priced plan,P20,83,1.36,yes,10.5,3x3.5h,10.5,12.75,0.0,0.0
+4,388.5,Priced plan,P21,60,0.86,yes,20.7,3x2.5h,7.5,9.75,0.0072,0.0
+4,388.5,Priced plan,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,0.6424
+4,388.5,Priced plan,P23,95,1.84,yes,5.2,3x4h,12.0,14.25,0.0,0.0373
+4,388.5,Priced plan,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,0.5588
+4,388.5,Priced plan,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,3.6755
+4,388.5,Priced plan,P26,92,0.5,yes,16.3,3x2h,6.0,8.25,0.0,0.0
+4,388.5,Priced plan,P27,98,0.95,yes,12.6,2x3h,6.0,7.5,0.0,0.0
+4,388.5,Priced plan,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,1.8132
+4,388.5,Priced plan,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.0
+4,388.5,Priced plan,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,1.8124
+4,388.5,Priced plan inside a floor,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,2.3418
+4,388.5,Priced plan inside a floor,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,1.1043
+4,388.5,Priced plan inside a floor,P03,59,0.68,yes,5.0,2x3h,6.0,7.5,0.0,0.0
+4,388.5,Priced plan inside a floor,P04,92,1.44,yes,14.7,2x4h,8.0,9.5,0.0,0.0
+4,388.5,Priced plan inside a floor,P05,110,1.13,yes,18.5,3x4h,12.0,14.25,0.0017,0.0703
+4,388.5,Priced plan inside a floor,P06,93,0.51,yes,15.3,4x2.5h,10.0,13.0,0.0028,0.0249
+4,388.5,Priced plan inside a floor,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,4.7642
+4,388.5,Priced plan inside a floor,P08,95,1.19,yes,11.4,3x3h,9.0,11.25,0.0,0.0
+4,388.5,Priced plan inside a floor,P09,61,1.49,yes,25.7,2x4.5h,9.0,10.5,0.0021,0.0
+4,388.5,Priced plan inside a floor,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.4397
+4,388.5,Priced plan inside a floor,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,0.7912
+4,388.5,Priced plan inside a floor,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,2.0552
+4,388.5,Priced plan inside a floor,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+4,388.5,Priced plan inside a floor,P14,68,1.91,yes,26.5,4x3h,12.0,15.0,0.0,0.277
+4,388.5,Priced plan inside a floor,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,0.729
+4,388.5,Priced plan inside a floor,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,1.116
+4,388.5,Priced plan inside a floor,P17,94,1.26,no,30.5,4x3h,12.0,15.0,0.0342,0.1921
+4,388.5,Priced plan inside a floor,P18,87,0.8,no,35.1,4x3h,12.0,15.0,0.0,0.0784
+4,388.5,Priced plan inside a floor,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,3.5587
+4,388.5,Priced plan inside a floor,P20,83,1.36,yes,10.5,3x3.5h,10.5,12.75,0.0,0.0
+4,388.5,Priced plan inside a floor,P21,60,0.86,yes,20.7,3x2.5h,7.5,9.75,0.0072,0.0
+4,388.5,Priced plan inside a floor,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,0.6424
+4,388.5,Priced plan inside a floor,P23,95,1.84,yes,5.2,3x4h,12.0,14.25,0.0,0.0373
+4,388.5,Priced plan inside a floor,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,0.5588
+4,388.5,Priced plan inside a floor,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,3.6755
+4,388.5,Priced plan inside a floor,P26,92,0.5,yes,16.3,3x2h,6.0,8.25,0.0,0.0
+4,388.5,Priced plan inside a floor,P27,98,0.95,yes,12.6,2x3h,6.0,7.5,0.0,0.0
+4,388.5,Priced plan inside a floor,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,1.8132
+4,388.5,Priced plan inside a floor,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.0
+4,388.5,Priced plan inside a floor,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,1.8124
+5,382.5,One rule for everybody,P01,102,2.81,yes,28.4,3x3.5h,10.5,12.75,2.3418,2.3418
+5,382.5,One rule for everybody,P02,112,1.8,no,21.9,3x3.5h,10.5,12.75,1.1043,1.1043
+5,382.5,One rule for everybody,P03,59,0.68,yes,5.0,3x3.5h,10.5,12.75,0.0,0.0
+5,382.5,One rule for everybody,P04,92,1.44,yes,14.7,3x3.5h,10.5,12.75,0.0,0.0
+5,382.5,One rule for everybody,P05,110,1.13,yes,18.5,3x3.5h,10.5,12.75,0.0703,0.0703
+5,382.5,One rule for everybody,P06,93,0.51,yes,15.3,3x3.5h,10.5,12.75,0.0249,0.0249
+5,382.5,One rule for everybody,P07,73,3.0,no,28.9,3x3.5h,10.5,12.75,4.7642,4.7642
+5,382.5,One rule for everybody,P08,95,1.19,yes,11.4,3x3.5h,10.5,12.75,0.0,0.0
+5,382.5,One rule for everybody,P09,61,1.49,yes,25.7,3x3.5h,10.5,12.75,0.0,0.0
+5,382.5,One rule for everybody,P10,69,2.72,yes,21.3,3x3.5h,10.5,12.75,0.4397,0.4397
+5,382.5,One rule for everybody,P11,83,1.72,no,27.1,3x3.5h,10.5,12.75,0.7912,0.7912
+5,382.5,One rule for everybody,P12,89,2.25,no,32.0,3x3.5h,10.5,12.75,2.0552,2.0552
+5,382.5,One rule for everybody,P13,65,1.58,yes,12.1,3x3.5h,10.5,12.75,0.0,0.0
+5,382.5,One rule for everybody,P14,68,1.91,yes,26.5,3x3.5h,10.5,12.75,0.277,0.277
+5,382.5,One rule for everybody,P15,77,2.25,yes,20.8,3x3.5h,10.5,12.75,0.729,0.729
+5,382.5,One rule for everybody,P16,58,1.95,no,34.2,3x3.5h,10.5,12.75,1.116,1.116
+5,382.5,One rule for everybody,P17,94,1.26,no,30.5,3x3.5h,10.5,12.75,0.1921,0.1921
+5,382.5,One rule for everybody,P18,87,0.8,no,35.1,3x3.5h,10.5,12.75,0.0784,0.0784
+5,382.5,One rule for everybody,P19,85,2.68,no,24.0,3x3.5h,10.5,12.75,3.5587,3.5587
+5,382.5,One rule for everybody,P20,83,1.36,yes,10.5,3x3.5h,10.5,12.75,0.0,0.0
+5,382.5,One rule for everybody,P21,60,0.86,yes,20.7,3x3.5h,10.5,12.75,0.0,0.0
+5,382.5,One rule for everybody,P22,61,1.72,no,19.7,3x3.5h,10.5,12.75,0.6424,0.6424
+5,382.5,One rule for everybody,P23,95,1.84,yes,5.2,3x3.5h,10.5,12.75,0.0373,0.0373
+5,382.5,One rule for everybody,P24,92,1.6,no,35.9,3x3.5h,10.5,12.75,0.5588,0.5588
+5,382.5,One rule for everybody,P25,76,2.75,no,35.5,3x3.5h,10.5,12.75,3.6755,3.6755
+5,382.5,One rule for everybody,P26,92,0.5,yes,16.3,3x3.5h,10.5,12.75,0.0,0.0
+5,382.5,One rule for everybody,P27,98,0.95,yes,12.6,3x3.5h,10.5,12.75,0.0,0.0
+5,382.5,One rule for everybody,P28,47,2.0,no,29.3,3x3.5h,10.5,12.75,1.8132,1.8132
+5,382.5,One rule for everybody,P29,56,2.08,yes,18.2,3x3.5h,10.5,12.75,0.0,0.0
+5,382.5,One rule for everybody,P30,82,2.17,no,27.2,3x3.5h,10.5,12.75,1.8124,1.8124
+5,382.5,Priced plan,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,2.3418
+5,382.5,Priced plan,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,1.1043
+5,382.5,Priced plan,P03,59,0.68,yes,5.0,2x2h,4.0,5.5,0.038,0.0
+5,382.5,Priced plan,P04,92,1.44,yes,14.7,2x4h,8.0,9.5,0.0,0.0
+5,382.5,Priced plan,P05,110,1.13,yes,18.5,3x4h,12.0,14.25,0.0017,0.0703
+5,382.5,Priced plan,P06,93,0.51,yes,15.3,4x2.5h,10.0,13.0,0.0028,0.0249
+5,382.5,Priced plan,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,4.7642
+5,382.5,Priced plan,P08,95,1.19,yes,11.4,3x2.5h,7.5,9.75,0.0162,0.0
+5,382.5,Priced plan,P09,61,1.49,yes,25.7,2x4h,8.0,9.5,0.0158,0.0
+5,382.5,Priced plan,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.4397
+5,382.5,Priced plan,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,0.7912
+5,382.5,Priced plan,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,2.0552
+5,382.5,Priced plan,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+5,382.5,Priced plan,P14,68,1.91,yes,26.5,4x3h,12.0,15.0,0.0,0.277
+5,382.5,Priced plan,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,0.729
+5,382.5,Priced plan,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,1.116
+5,382.5,Priced plan,P17,94,1.26,no,30.5,4x3h,12.0,15.0,0.0342,0.1921
+5,382.5,Priced plan,P18,87,0.8,no,35.1,3x4h,12.0,14.25,0.0082,0.0784
+5,382.5,Priced plan,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,3.5587
+5,382.5,Priced plan,P20,83,1.36,yes,10.5,3x3.5h,10.5,12.75,0.0,0.0
+5,382.5,Priced plan,P21,60,0.86,yes,20.7,3x2.5h,7.5,9.75,0.0072,0.0
+5,382.5,Priced plan,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,0.6424
+5,382.5,Priced plan,P23,95,1.84,yes,5.2,3x4h,12.0,14.25,0.0,0.0373
+5,382.5,Priced plan,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,0.5588
+5,382.5,Priced plan,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,3.6755
+5,382.5,Priced plan,P26,92,0.5,yes,16.3,2x3h,6.0,7.5,0.0112,0.0
+5,382.5,Priced plan,P27,98,0.95,yes,12.6,2x3h,6.0,7.5,0.0,0.0
+5,382.5,Priced plan,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,1.8132
+5,382.5,Priced plan,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.0
+5,382.5,Priced plan,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,1.8124
+5,382.5,Priced plan inside a floor,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,2.3418
+5,382.5,Priced plan inside a floor,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,1.1043
+5,382.5,Priced plan inside a floor,P03,59,0.68,yes,5.0,2x2h,4.0,5.5,0.038,0.0
+5,382.5,Priced plan inside a floor,P04,92,1.44,yes,14.7,2x4h,8.0,9.5,0.0,0.0
+5,382.5,Priced plan inside a floor,P05,110,1.13,yes,18.5,3x4h,12.0,14.25,0.0017,0.0703
+5,382.5,Priced plan inside a floor,P06,93,0.51,yes,15.3,4x2.5h,10.0,13.0,0.0028,0.0249
+5,382.5,Priced plan inside a floor,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,4.7642
+5,382.5,Priced plan inside a floor,P08,95,1.19,yes,11.4,3x2.5h,7.5,9.75,0.0162,0.0
+5,382.5,Priced plan inside a floor,P09,61,1.49,yes,25.7,2x4h,8.0,9.5,0.0158,0.0
+5,382.5,Priced plan inside a floor,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.4397
+5,382.5,Priced plan inside a floor,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,0.7912
+5,382.5,Priced plan inside a floor,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,2.0552
+5,382.5,Priced plan inside a floor,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+5,382.5,Priced plan inside a floor,P14,68,1.91,yes,26.5,4x3h,12.0,15.0,0.0,0.277
+5,382.5,Priced plan inside a floor,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,0.729
+5,382.5,Priced plan inside a floor,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,1.116
+5,382.5,Priced plan inside a floor,P17,94,1.26,no,30.5,4x3h,12.0,15.0,0.0342,0.1921
+5,382.5,Priced plan inside a floor,P18,87,0.8,no,35.1,3x4h,12.0,14.25,0.0082,0.0784
+5,382.5,Priced plan inside a floor,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,3.5587
+5,382.5,Priced plan inside a floor,P20,83,1.36,yes,10.5,3x3.5h,10.5,12.75,0.0,0.0
+5,382.5,Priced plan inside a floor,P21,60,0.86,yes,20.7,3x2.5h,7.5,9.75,0.0072,0.0
+5,382.5,Priced plan inside a floor,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,0.6424
+5,382.5,Priced plan inside a floor,P23,95,1.84,yes,5.2,3x4h,12.0,14.25,0.0,0.0373
+5,382.5,Priced plan inside a floor,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,0.5588
+5,382.5,Priced plan inside a floor,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,3.6755
+5,382.5,Priced plan inside a floor,P26,92,0.5,yes,16.3,2x3h,6.0,7.5,0.0112,0.0
+5,382.5,Priced plan inside a floor,P27,98,0.95,yes,12.6,2x3h,6.0,7.5,0.0,0.0
+5,382.5,Priced plan inside a floor,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,1.8132
+5,382.5,Priced plan inside a floor,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.0
+5,382.5,Priced plan inside a floor,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,1.8124
+6,379.2,One rule for everybody,P01,102,2.81,yes,28.4,2x4.5h,9.0,10.5,3.1949,3.1949
+6,379.2,One rule for everybody,P02,112,1.8,no,21.9,2x4.5h,9.0,10.5,1.9432,1.9432
+6,379.2,One rule for everybody,P03,59,0.68,yes,5.0,2x4.5h,9.0,10.5,0.0,0.0
+6,379.2,One rule for everybody,P04,92,1.44,yes,14.7,2x4.5h,9.0,10.5,0.0,0.0
+6,379.2,One rule for everybody,P05,110,1.13,yes,18.5,2x4.5h,9.0,10.5,0.2235,0.2235
+6,379.2,One rule for everybody,P06,93,0.51,yes,15.3,2x4.5h,9.0,10.5,0.2045,0.2045
+6,379.2,One rule for everybody,P07,73,3.0,no,28.9,2x4.5h,9.0,10.5,6.4997,6.4997
+6,379.2,One rule for everybody,P08,95,1.19,yes,11.4,2x4.5h,9.0,10.5,0.0259,0.0259
+6,379.2,One rule for everybody,P09,61,1.49,yes,25.7,2x4.5h,9.0,10.5,0.0021,0.0021
+6,379.2,One rule for everybody,P10,69,2.72,yes,21.3,2x4.5h,9.0,10.5,0.7349,0.7349
+6,379.2,One rule for everybody,P11,83,1.72,no,27.1,2x4.5h,9.0,10.5,1.5408,1.5408
+6,379.2,One rule for everybody,P12,89,2.25,no,32.0,2x4.5h,9.0,10.5,3.0808,3.0808
+6,379.2,One rule for everybody,P13,65,1.58,yes,12.1,2x4.5h,9.0,10.5,0.0,0.0
+6,379.2,One rule for everybody,P14,68,1.91,yes,26.5,2x4.5h,9.0,10.5,0.5192,0.5192
+6,379.2,One rule for everybody,P15,77,2.25,yes,20.8,2x4.5h,9.0,10.5,1.2614,1.2614
+6,379.2,One rule for everybody,P16,58,1.95,no,34.2,2x4.5h,9.0,10.5,1.8978,1.8978
+6,379.2,One rule for everybody,P17,94,1.26,no,30.5,2x4.5h,9.0,10.5,0.5169,0.5169
+6,379.2,One rule for everybody,P18,87,0.8,no,35.1,2x4.5h,9.0,10.5,0.2573,0.2573
+6,379.2,One rule for everybody,P19,85,2.68,no,24.0,2x4.5h,9.0,10.5,4.8894,4.8894
+6,379.2,One rule for everybody,P20,83,1.36,yes,10.5,2x4.5h,9.0,10.5,0.11,0.11
+6,379.2,One rule for everybody,P21,60,0.86,yes,20.7,2x4.5h,9.0,10.5,0.0647,0.0647
+6,379.2,One rule for everybody,P22,61,1.72,no,19.7,2x4.5h,9.0,10.5,1.1935,1.1935
+6,379.2,One rule for everybody,P23,95,1.84,yes,5.2,2x4.5h,9.0,10.5,0.1936,0.1936
+6,379.2,One rule for everybody,P24,92,1.6,no,35.9,2x4.5h,9.0,10.5,1.3078,1.3078
+6,379.2,One rule for everybody,P25,76,2.75,no,35.5,2x4.5h,9.0,10.5,4.8861,4.8861
+6,379.2,One rule for everybody,P26,92,0.5,yes,16.3,2x4.5h,9.0,10.5,0.0,0.0
+6,379.2,One rule for everybody,P27,98,0.95,yes,12.6,2x4.5h,9.0,10.5,0.0,0.0
+6,379.2,One rule for everybody,P28,47,2.0,no,29.3,2x4.5h,9.0,10.5,4.2548,4.2548
+6,379.2,One rule for everybody,P29,56,2.08,yes,18.2,2x4.5h,9.0,10.5,0.0,0.0
+6,379.2,One rule for everybody,P30,82,2.17,no,27.2,2x4.5h,9.0,10.5,2.8129,2.8129
+6,379.2,Priced plan,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,3.1949
+6,379.2,Priced plan,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,1.9432
+6,379.2,Priced plan,P03,59,0.68,yes,5.0,2x2h,4.0,5.5,0.038,0.0
+6,379.2,Priced plan,P04,92,1.44,yes,14.7,2x3h,6.0,7.5,0.0432,0.0
+6,379.2,Priced plan,P05,110,1.13,yes,18.5,3x4h,12.0,14.25,0.0017,0.2235
+6,379.2,Priced plan,P06,93,0.51,yes,15.3,4x2.5h,10.0,13.0,0.0028,0.2045
+6,379.2,Priced plan,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,6.4997
+6,379.2,Priced plan,P08,95,1.19,yes,11.4,3x2.5h,7.5,9.75,0.0162,0.0259
+6,379.2,Priced plan,P09,61,1.49,yes,25.7,2x4h,8.0,9.5,0.0158,0.0021
+6,379.2,Priced plan,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.7349
+6,379.2,Priced plan,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,1.5408
+6,379.2,Priced plan,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,3.0808
+6,379.2,Priced plan,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+6,379.2,Priced plan,P14,68,1.91,yes,26.5,4x3h,12.0,15.0,0.0,0.5192
+6,379.2,Priced plan,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,1.2614
+6,379.2,Priced plan,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,1.8978
+6,379.2,Priced plan,P17,94,1.26,no,30.5,4x3h,12.0,15.0,0.0342,0.5169
+6,379.2,Priced plan,P18,87,0.8,no,35.1,3x4h,12.0,14.25,0.0082,0.2573
+6,379.2,Priced plan,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,4.8894
+6,379.2,Priced plan,P20,83,1.36,yes,10.5,3x3.5h,10.5,12.75,0.0,0.11
+6,379.2,Priced plan,P21,60,0.86,yes,20.7,3x2.5h,7.5,9.75,0.0072,0.0647
+6,379.2,Priced plan,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,1.1935
+6,379.2,Priced plan,P23,95,1.84,yes,5.2,4x2.5h,10.0,13.0,0.0275,0.1936
+6,379.2,Priced plan,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,1.3078
+6,379.2,Priced plan,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,4.8861
+6,379.2,Priced plan,P26,92,0.5,yes,16.3,2x3h,6.0,7.5,0.0112,0.0
+6,379.2,Priced plan,P27,98,0.95,yes,12.6,2x3h,6.0,7.5,0.0,0.0
+6,379.2,Priced plan,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,4.2548
+6,379.2,Priced plan,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.0
+6,379.2,Priced plan,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,2.8129
+6,379.2,Priced plan inside a floor,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,3.1949
+6,379.2,Priced plan inside a floor,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,1.9432
+6,379.2,Priced plan inside a floor,P03,59,0.68,yes,5.0,2x2h,4.0,5.5,0.038,0.0
+6,379.2,Priced plan inside a floor,P04,92,1.44,yes,14.7,2x3h,6.0,7.5,0.0432,0.0
+6,379.2,Priced plan inside a floor,P05,110,1.13,yes,18.5,3x4h,12.0,14.25,0.0017,0.2235
+6,379.2,Priced plan inside a floor,P06,93,0.51,yes,15.3,4x2.5h,10.0,13.0,0.0028,0.2045
+6,379.2,Priced plan inside a floor,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,6.4997
+6,379.2,Priced plan inside a floor,P08,95,1.19,yes,11.4,3x2.5h,7.5,9.75,0.0162,0.0259
+6,379.2,Priced plan inside a floor,P09,61,1.49,yes,25.7,2x4h,8.0,9.5,0.0158,0.0021
+6,379.2,Priced plan inside a floor,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.7349
+6,379.2,Priced plan inside a floor,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,1.5408
+6,379.2,Priced plan inside a floor,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,3.0808
+6,379.2,Priced plan inside a floor,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+6,379.2,Priced plan inside a floor,P14,68,1.91,yes,26.5,4x3h,12.0,15.0,0.0,0.5192
+6,379.2,Priced plan inside a floor,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,1.2614
+6,379.2,Priced plan inside a floor,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,1.8978
+6,379.2,Priced plan inside a floor,P17,94,1.26,no,30.5,4x3h,12.0,15.0,0.0342,0.5169
+6,379.2,Priced plan inside a floor,P18,87,0.8,no,35.1,3x4h,12.0,14.25,0.0082,0.2573
+6,379.2,Priced plan inside a floor,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,4.8894
+6,379.2,Priced plan inside a floor,P20,83,1.36,yes,10.5,3x3.5h,10.5,12.75,0.0,0.11
+6,379.2,Priced plan inside a floor,P21,60,0.86,yes,20.7,3x2.5h,7.5,9.75,0.0072,0.0647
+6,379.2,Priced plan inside a floor,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,1.1935
+6,379.2,Priced plan inside a floor,P23,95,1.84,yes,5.2,4x2.5h,10.0,13.0,0.0275,0.1936
+6,379.2,Priced plan inside a floor,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,1.3078
+6,379.2,Priced plan inside a floor,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,4.8861
+6,379.2,Priced plan inside a floor,P26,92,0.5,yes,16.3,2x3h,6.0,7.5,0.0112,0.0
+6,379.2,Priced plan inside a floor,P27,98,0.95,yes,12.6,2x3h,6.0,7.5,0.0,0.0
+6,379.2,Priced plan inside a floor,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,4.2548
+6,379.2,Priced plan inside a floor,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.0
+6,379.2,Priced plan inside a floor,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,2.8129
+7,374.0,One rule for everybody,P01,102,2.81,yes,28.4,2x4.5h,9.0,10.5,3.1949,3.1949
+7,374.0,One rule for everybody,P02,112,1.8,no,21.9,2x4.5h,9.0,10.5,1.9432,1.9432
+7,374.0,One rule for everybody,P03,59,0.68,yes,5.0,2x4.5h,9.0,10.5,0.0,0.0
+7,374.0,One rule for everybody,P04,92,1.44,yes,14.7,2x4.5h,9.0,10.5,0.0,0.0
+7,374.0,One rule for everybody,P05,110,1.13,yes,18.5,2x4.5h,9.0,10.5,0.2235,0.2235
+7,374.0,One rule for everybody,P06,93,0.51,yes,15.3,2x4.5h,9.0,10.5,0.2045,0.2045
+7,374.0,One rule for everybody,P07,73,3.0,no,28.9,2x4.5h,9.0,10.5,6.4997,6.4997
+7,374.0,One rule for everybody,P08,95,1.19,yes,11.4,2x4.5h,9.0,10.5,0.0259,0.0259
+7,374.0,One rule for everybody,P09,61,1.49,yes,25.7,2x4.5h,9.0,10.5,0.0021,0.0021
+7,374.0,One rule for everybody,P10,69,2.72,yes,21.3,2x4.5h,9.0,10.5,0.7349,0.7349
+7,374.0,One rule for everybody,P11,83,1.72,no,27.1,2x4.5h,9.0,10.5,1.5408,1.5408
+7,374.0,One rule for everybody,P12,89,2.25,no,32.0,2x4.5h,9.0,10.5,3.0808,3.0808
+7,374.0,One rule for everybody,P13,65,1.58,yes,12.1,2x4.5h,9.0,10.5,0.0,0.0
+7,374.0,One rule for everybody,P14,68,1.91,yes,26.5,2x4.5h,9.0,10.5,0.5192,0.5192
+7,374.0,One rule for everybody,P15,77,2.25,yes,20.8,2x4.5h,9.0,10.5,1.2614,1.2614
+7,374.0,One rule for everybody,P16,58,1.95,no,34.2,2x4.5h,9.0,10.5,1.8978,1.8978
+7,374.0,One rule for everybody,P17,94,1.26,no,30.5,2x4.5h,9.0,10.5,0.5169,0.5169
+7,374.0,One rule for everybody,P18,87,0.8,no,35.1,2x4.5h,9.0,10.5,0.2573,0.2573
+7,374.0,One rule for everybody,P19,85,2.68,no,24.0,2x4.5h,9.0,10.5,4.8894,4.8894
+7,374.0,One rule for everybody,P20,83,1.36,yes,10.5,2x4.5h,9.0,10.5,0.11,0.11
+7,374.0,One rule for everybody,P21,60,0.86,yes,20.7,2x4.5h,9.0,10.5,0.0647,0.0647
+7,374.0,One rule for everybody,P22,61,1.72,no,19.7,2x4.5h,9.0,10.5,1.1935,1.1935
+7,374.0,One rule for everybody,P23,95,1.84,yes,5.2,2x4.5h,9.0,10.5,0.1936,0.1936
+7,374.0,One rule for everybody,P24,92,1.6,no,35.9,2x4.5h,9.0,10.5,1.3078,1.3078
+7,374.0,One rule for everybody,P25,76,2.75,no,35.5,2x4.5h,9.0,10.5,4.8861,4.8861
+7,374.0,One rule for everybody,P26,92,0.5,yes,16.3,2x4.5h,9.0,10.5,0.0,0.0
+7,374.0,One rule for everybody,P27,98,0.95,yes,12.6,2x4.5h,9.0,10.5,0.0,0.0
+7,374.0,One rule for everybody,P28,47,2.0,no,29.3,2x4.5h,9.0,10.5,4.2548,4.2548
+7,374.0,One rule for everybody,P29,56,2.08,yes,18.2,2x4.5h,9.0,10.5,0.0,0.0
+7,374.0,One rule for everybody,P30,82,2.17,no,27.2,2x4.5h,9.0,10.5,2.8129,2.8129
+7,374.0,Priced plan,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,3.1949
+7,374.0,Priced plan,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,1.9432
+7,374.0,Priced plan,P03,59,0.68,yes,5.0,2x2h,4.0,5.5,0.038,0.0
+7,374.0,Priced plan,P04,92,1.44,yes,14.7,2x3h,6.0,7.5,0.0432,0.0
+7,374.0,Priced plan,P05,110,1.13,yes,18.5,3x3.5h,10.5,12.75,0.0703,0.2235
+7,374.0,Priced plan,P06,93,0.51,yes,15.3,4x2.5h,10.0,13.0,0.0028,0.2045
+7,374.0,Priced plan,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,6.4997
+7,374.0,Priced plan,P08,95,1.19,yes,11.4,3x2.5h,7.5,9.75,0.0162,0.0259
+7,374.0,Priced plan,P09,61,1.49,yes,25.7,2x4h,8.0,9.5,0.0158,0.0021
+7,374.0,Priced plan,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.7349
+7,374.0,Priced plan,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,1.5408
+7,374.0,Priced plan,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,3.0808
+7,374.0,Priced plan,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+7,374.0,Priced plan,P14,68,1.91,yes,26.5,4x3h,12.0,15.0,0.0,0.5192
+7,374.0,Priced plan,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,1.2614
+7,374.0,Priced plan,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,1.8978
+7,374.0,Priced plan,P17,94,1.26,no,30.5,4x3h,12.0,15.0,0.0342,0.5169
+7,374.0,Priced plan,P18,87,0.8,no,35.1,4x2.5h,10.0,13.0,0.0604,0.2573
+7,374.0,Priced plan,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,4.8894
+7,374.0,Priced plan,P20,83,1.36,yes,10.5,2x4.5h,9.0,10.5,0.11,0.11
+7,374.0,Priced plan,P21,60,0.86,yes,20.7,3x2.5h,7.5,9.75,0.0072,0.0647
+7,374.0,Priced plan,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,1.1935
+7,374.0,Priced plan,P23,95,1.84,yes,5.2,3x3.5h,10.5,12.75,0.0373,0.1936
+7,374.0,Priced plan,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,1.3078
+7,374.0,Priced plan,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,4.8861
+7,374.0,Priced plan,P26,92,0.5,yes,16.3,2x3h,6.0,7.5,0.0112,0.0
+7,374.0,Priced plan,P27,98,0.95,yes,12.6,2x3h,6.0,7.5,0.0,0.0
+7,374.0,Priced plan,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,4.2548
+7,374.0,Priced plan,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.0
+7,374.0,Priced plan,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,2.8129
+7,374.0,Priced plan inside a floor,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,3.1949
+7,374.0,Priced plan inside a floor,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,1.9432
+7,374.0,Priced plan inside a floor,P03,59,0.68,yes,5.0,2x2h,4.0,5.5,0.038,0.0
+7,374.0,Priced plan inside a floor,P04,92,1.44,yes,14.7,2x3h,6.0,7.5,0.0432,0.0
+7,374.0,Priced plan inside a floor,P05,110,1.13,yes,18.5,3x3.5h,10.5,12.75,0.0703,0.2235
+7,374.0,Priced plan inside a floor,P06,93,0.51,yes,15.3,4x2.5h,10.0,13.0,0.0028,0.2045
+7,374.0,Priced plan inside a floor,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,6.4997
+7,374.0,Priced plan inside a floor,P08,95,1.19,yes,11.4,3x2.5h,7.5,9.75,0.0162,0.0259
+7,374.0,Priced plan inside a floor,P09,61,1.49,yes,25.7,2x4h,8.0,9.5,0.0158,0.0021
+7,374.0,Priced plan inside a floor,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.7349
+7,374.0,Priced plan inside a floor,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,1.5408
+7,374.0,Priced plan inside a floor,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,3.0808
+7,374.0,Priced plan inside a floor,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+7,374.0,Priced plan inside a floor,P14,68,1.91,yes,26.5,4x3h,12.0,15.0,0.0,0.5192
+7,374.0,Priced plan inside a floor,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,1.2614
+7,374.0,Priced plan inside a floor,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,1.8978
+7,374.0,Priced plan inside a floor,P17,94,1.26,no,30.5,4x3h,12.0,15.0,0.0342,0.5169
+7,374.0,Priced plan inside a floor,P18,87,0.8,no,35.1,4x2.5h,10.0,13.0,0.0604,0.2573
+7,374.0,Priced plan inside a floor,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,4.8894
+7,374.0,Priced plan inside a floor,P20,83,1.36,yes,10.5,2x4.5h,9.0,10.5,0.11,0.11
+7,374.0,Priced plan inside a floor,P21,60,0.86,yes,20.7,3x2.5h,7.5,9.75,0.0072,0.0647
+7,374.0,Priced plan inside a floor,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,1.1935
+7,374.0,Priced plan inside a floor,P23,95,1.84,yes,5.2,3x3.5h,10.5,12.75,0.0373,0.1936
+7,374.0,Priced plan inside a floor,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,1.3078
+7,374.0,Priced plan inside a floor,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,4.8861
+7,374.0,Priced plan inside a floor,P26,92,0.5,yes,16.3,2x3h,6.0,7.5,0.0112,0.0
+7,374.0,Priced plan inside a floor,P27,98,0.95,yes,12.6,2x3h,6.0,7.5,0.0,0.0
+7,374.0,Priced plan inside a floor,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,4.2548
+7,374.0,Priced plan inside a floor,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.0
+7,374.0,Priced plan inside a floor,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,2.8129
+8,347.2,One rule for everybody,P01,102,2.81,yes,28.4,2x4.5h,9.0,10.5,3.1949,3.1949
+8,347.2,One rule for everybody,P02,112,1.8,no,21.9,2x4.5h,9.0,10.5,1.9432,1.9432
+8,347.2,One rule for everybody,P03,59,0.68,yes,5.0,2x4.5h,9.0,10.5,0.0,0.0
+8,347.2,One rule for everybody,P04,92,1.44,yes,14.7,2x4.5h,9.0,10.5,0.0,0.0
+8,347.2,One rule for everybody,P05,110,1.13,yes,18.5,2x4.5h,9.0,10.5,0.2235,0.2235
+8,347.2,One rule for everybody,P06,93,0.51,yes,15.3,2x4.5h,9.0,10.5,0.2045,0.2045
+8,347.2,One rule for everybody,P07,73,3.0,no,28.9,2x4.5h,9.0,10.5,6.4997,6.4997
+8,347.2,One rule for everybody,P08,95,1.19,yes,11.4,2x4.5h,9.0,10.5,0.0259,0.0259
+8,347.2,One rule for everybody,P09,61,1.49,yes,25.7,2x4.5h,9.0,10.5,0.0021,0.0021
+8,347.2,One rule for everybody,P10,69,2.72,yes,21.3,2x4.5h,9.0,10.5,0.7349,0.7349
+8,347.2,One rule for everybody,P11,83,1.72,no,27.1,2x4.5h,9.0,10.5,1.5408,1.5408
+8,347.2,One rule for everybody,P12,89,2.25,no,32.0,2x4.5h,9.0,10.5,3.0808,3.0808
+8,347.2,One rule for everybody,P13,65,1.58,yes,12.1,2x4.5h,9.0,10.5,0.0,0.0
+8,347.2,One rule for everybody,P14,68,1.91,yes,26.5,2x4.5h,9.0,10.5,0.5192,0.5192
+8,347.2,One rule for everybody,P15,77,2.25,yes,20.8,2x4.5h,9.0,10.5,1.2614,1.2614
+8,347.2,One rule for everybody,P16,58,1.95,no,34.2,2x4.5h,9.0,10.5,1.8978,1.8978
+8,347.2,One rule for everybody,P17,94,1.26,no,30.5,2x4.5h,9.0,10.5,0.5169,0.5169
+8,347.2,One rule for everybody,P18,87,0.8,no,35.1,2x4.5h,9.0,10.5,0.2573,0.2573
+8,347.2,One rule for everybody,P19,85,2.68,no,24.0,2x4.5h,9.0,10.5,4.8894,4.8894
+8,347.2,One rule for everybody,P20,83,1.36,yes,10.5,2x4.5h,9.0,10.5,0.11,0.11
+8,347.2,One rule for everybody,P21,60,0.86,yes,20.7,2x4.5h,9.0,10.5,0.0647,0.0647
+8,347.2,One rule for everybody,P22,61,1.72,no,19.7,2x4.5h,9.0,10.5,1.1935,1.1935
+8,347.2,One rule for everybody,P23,95,1.84,yes,5.2,2x4.5h,9.0,10.5,0.1936,0.1936
+8,347.2,One rule for everybody,P24,92,1.6,no,35.9,2x4.5h,9.0,10.5,1.3078,1.3078
+8,347.2,One rule for everybody,P25,76,2.75,no,35.5,2x4.5h,9.0,10.5,4.8861,4.8861
+8,347.2,One rule for everybody,P26,92,0.5,yes,16.3,2x4.5h,9.0,10.5,0.0,0.0
+8,347.2,One rule for everybody,P27,98,0.95,yes,12.6,2x4.5h,9.0,10.5,0.0,0.0
+8,347.2,One rule for everybody,P28,47,2.0,no,29.3,2x4.5h,9.0,10.5,4.2548,4.2548
+8,347.2,One rule for everybody,P29,56,2.08,yes,18.2,2x4.5h,9.0,10.5,0.0,0.0
+8,347.2,One rule for everybody,P30,82,2.17,no,27.2,2x4.5h,9.0,10.5,2.8129,2.8129
+8,347.2,Priced plan,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,3.1949
+8,347.2,Priced plan,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,1.9432
+8,347.2,Priced plan,P03,59,0.68,yes,5.0,2x2h,4.0,5.5,0.038,0.0
+8,347.2,Priced plan,P04,92,1.44,yes,14.7,2x3h,6.0,7.5,0.0432,0.0
+8,347.2,Priced plan,P05,110,1.13,yes,18.5,2x3h,6.0,7.5,0.3927,0.2235
+8,347.2,Priced plan,P06,93,0.51,yes,15.3,2x3h,6.0,7.5,0.3737,0.2045
+8,347.2,Priced plan,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,6.4997
+8,347.2,Priced plan,P08,95,1.19,yes,11.4,2x3h,6.0,7.5,0.1692,0.0259
+8,347.2,Priced plan,P09,61,1.49,yes,25.7,2x4h,8.0,9.5,0.0158,0.0021
+8,347.2,Priced plan,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.7349
+8,347.2,Priced plan,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,1.5408
+8,347.2,Priced plan,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,3.0808
+8,347.2,Priced plan,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+8,347.2,Priced plan,P14,68,1.91,yes,26.5,4x2.5h,10.0,13.0,0.1439,0.5192
+8,347.2,Priced plan,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,1.2614
+8,347.2,Priced plan,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,1.8978
+8,347.2,Priced plan,P17,94,1.26,no,30.5,4x2.5h,10.0,13.0,0.1543,0.5169
+8,347.2,Priced plan,P18,87,0.8,no,35.1,3x3h,9.0,11.25,0.1641,0.2573
+8,347.2,Priced plan,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,4.8894
+8,347.2,Priced plan,P20,83,1.36,yes,10.5,2x4.5h,9.0,10.5,0.11,0.11
+8,347.2,Priced plan,P21,60,0.86,yes,20.7,3x2.5h,7.5,9.75,0.0072,0.0647
+8,347.2,Priced plan,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,1.1935
+8,347.2,Priced plan,P23,95,1.84,yes,5.2,2x4h,8.0,9.5,0.2402,0.1936
+8,347.2,Priced plan,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,1.3078
+8,347.2,Priced plan,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,4.8861
+8,347.2,Priced plan,P26,92,0.5,yes,16.3,2x2h,4.0,5.5,0.1471,0.0
+8,347.2,Priced plan,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.0
+8,347.2,Priced plan,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,4.2548
+8,347.2,Priced plan,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.0
+8,347.2,Priced plan,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,2.8129
+8,347.2,Priced plan inside a floor,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,3.1949
+8,347.2,Priced plan inside a floor,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,1.9432
+8,347.2,Priced plan inside a floor,P03,59,0.68,yes,5.0,2x2h,4.0,5.5,0.038,0.0
+8,347.2,Priced plan inside a floor,P04,92,1.44,yes,14.7,2x3h,6.0,7.5,0.0432,0.0
+8,347.2,Priced plan inside a floor,P05,110,1.13,yes,18.5,2x3h,6.0,7.5,0.3927,0.2235
+8,347.2,Priced plan inside a floor,P06,93,0.51,yes,15.3,2x3h,6.0,7.5,0.3737,0.2045
+8,347.2,Priced plan inside a floor,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,6.4997
+8,347.2,Priced plan inside a floor,P08,95,1.19,yes,11.4,2x3h,6.0,7.5,0.1692,0.0259
+8,347.2,Priced plan inside a floor,P09,61,1.49,yes,25.7,2x4h,8.0,9.5,0.0158,0.0021
+8,347.2,Priced plan inside a floor,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.7349
+8,347.2,Priced plan inside a floor,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,1.5408
+8,347.2,Priced plan inside a floor,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,3.0808
+8,347.2,Priced plan inside a floor,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+8,347.2,Priced plan inside a floor,P14,68,1.91,yes,26.5,4x2.5h,10.0,13.0,0.1439,0.5192
+8,347.2,Priced plan inside a floor,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,1.2614
+8,347.2,Priced plan inside a floor,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,1.8978
+8,347.2,Priced plan inside a floor,P17,94,1.26,no,30.5,4x2.5h,10.0,13.0,0.1543,0.5169
+8,347.2,Priced plan inside a floor,P18,87,0.8,no,35.1,3x3h,9.0,11.25,0.1641,0.2573
+8,347.2,Priced plan inside a floor,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,4.8894
+8,347.2,Priced plan inside a floor,P20,83,1.36,yes,10.5,2x4.5h,9.0,10.5,0.11,0.11
+8,347.2,Priced plan inside a floor,P21,60,0.86,yes,20.7,3x2.5h,7.5,9.75,0.0072,0.0647
+8,347.2,Priced plan inside a floor,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,1.1935
+8,347.2,Priced plan inside a floor,P23,95,1.84,yes,5.2,2x4h,8.0,9.5,0.2402,0.1936
+8,347.2,Priced plan inside a floor,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,1.3078
+8,347.2,Priced plan inside a floor,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,4.8861
+8,347.2,Priced plan inside a floor,P26,92,0.5,yes,16.3,2x2h,4.0,5.5,0.1471,0.0
+8,347.2,Priced plan inside a floor,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.0
+8,347.2,Priced plan inside a floor,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,4.2548
+8,347.2,Priced plan inside a floor,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.0
+8,347.2,Priced plan inside a floor,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,2.8129
+9,337.0,One rule for everybody,P01,102,2.81,yes,28.4,2x4.5h,9.0,10.5,3.1949,3.1949
+9,337.0,One rule for everybody,P02,112,1.8,no,21.9,2x4.5h,9.0,10.5,1.9432,1.9432
+9,337.0,One rule for everybody,P03,59,0.68,yes,5.0,2x4.5h,9.0,10.5,0.0,0.0
+9,337.0,One rule for everybody,P04,92,1.44,yes,14.7,2x4.5h,9.0,10.5,0.0,0.0
+9,337.0,One rule for everybody,P05,110,1.13,yes,18.5,2x4.5h,9.0,10.5,0.2235,0.2235
+9,337.0,One rule for everybody,P06,93,0.51,yes,15.3,2x4.5h,9.0,10.5,0.2045,0.2045
+9,337.0,One rule for everybody,P07,73,3.0,no,28.9,2x4.5h,9.0,10.5,6.4997,6.4997
+9,337.0,One rule for everybody,P08,95,1.19,yes,11.4,2x4.5h,9.0,10.5,0.0259,0.0259
+9,337.0,One rule for everybody,P09,61,1.49,yes,25.7,2x4.5h,9.0,10.5,0.0021,0.0021
+9,337.0,One rule for everybody,P10,69,2.72,yes,21.3,2x4.5h,9.0,10.5,0.7349,0.7349
+9,337.0,One rule for everybody,P11,83,1.72,no,27.1,2x4.5h,9.0,10.5,1.5408,1.5408
+9,337.0,One rule for everybody,P12,89,2.25,no,32.0,2x4.5h,9.0,10.5,3.0808,3.0808
+9,337.0,One rule for everybody,P13,65,1.58,yes,12.1,2x4.5h,9.0,10.5,0.0,0.0
+9,337.0,One rule for everybody,P14,68,1.91,yes,26.5,2x4.5h,9.0,10.5,0.5192,0.5192
+9,337.0,One rule for everybody,P15,77,2.25,yes,20.8,2x4.5h,9.0,10.5,1.2614,1.2614
+9,337.0,One rule for everybody,P16,58,1.95,no,34.2,2x4.5h,9.0,10.5,1.8978,1.8978
+9,337.0,One rule for everybody,P17,94,1.26,no,30.5,2x4.5h,9.0,10.5,0.5169,0.5169
+9,337.0,One rule for everybody,P18,87,0.8,no,35.1,2x4.5h,9.0,10.5,0.2573,0.2573
+9,337.0,One rule for everybody,P19,85,2.68,no,24.0,2x4.5h,9.0,10.5,4.8894,4.8894
+9,337.0,One rule for everybody,P20,83,1.36,yes,10.5,2x4.5h,9.0,10.5,0.11,0.11
+9,337.0,One rule for everybody,P21,60,0.86,yes,20.7,2x4.5h,9.0,10.5,0.0647,0.0647
+9,337.0,One rule for everybody,P22,61,1.72,no,19.7,2x4.5h,9.0,10.5,1.1935,1.1935
+9,337.0,One rule for everybody,P23,95,1.84,yes,5.2,2x4.5h,9.0,10.5,0.1936,0.1936
+9,337.0,One rule for everybody,P24,92,1.6,no,35.9,2x4.5h,9.0,10.5,1.3078,1.3078
+9,337.0,One rule for everybody,P25,76,2.75,no,35.5,2x4.5h,9.0,10.5,4.8861,4.8861
+9,337.0,One rule for everybody,P26,92,0.5,yes,16.3,2x4.5h,9.0,10.5,0.0,0.0
+9,337.0,One rule for everybody,P27,98,0.95,yes,12.6,2x4.5h,9.0,10.5,0.0,0.0
+9,337.0,One rule for everybody,P28,47,2.0,no,29.3,2x4.5h,9.0,10.5,4.2548,4.2548
+9,337.0,One rule for everybody,P29,56,2.08,yes,18.2,2x4.5h,9.0,10.5,0.0,0.0
+9,337.0,One rule for everybody,P30,82,2.17,no,27.2,2x4.5h,9.0,10.5,2.8129,2.8129
+9,337.0,Priced plan,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,3.1949
+9,337.0,Priced plan,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,1.9432
+9,337.0,Priced plan,P03,59,0.68,yes,5.0,2x2h,4.0,5.5,0.038,0.0
+9,337.0,Priced plan,P04,92,1.44,yes,14.7,2x3h,6.0,7.5,0.0432,0.0
+9,337.0,Priced plan,P05,110,1.13,yes,18.5,2x3h,6.0,7.5,0.3927,0.2235
+9,337.0,Priced plan,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.2045
+9,337.0,Priced plan,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,6.4997
+9,337.0,Priced plan,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.0259
+9,337.0,Priced plan,P09,61,1.49,yes,25.7,2x4h,8.0,9.5,0.0158,0.0021
+9,337.0,Priced plan,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.7349
+9,337.0,Priced plan,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,1.5408
+9,337.0,Priced plan,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,3.0808
+9,337.0,Priced plan,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+9,337.0,Priced plan,P14,68,1.91,yes,26.5,4x2.5h,10.0,13.0,0.1439,0.5192
+9,337.0,Priced plan,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,1.2614
+9,337.0,Priced plan,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,1.8978
+9,337.0,Priced plan,P17,94,1.26,no,30.5,4x2.5h,10.0,13.0,0.1543,0.5169
+9,337.0,Priced plan,P18,87,0.8,no,35.1,2x4h,8.0,9.5,0.3061,0.2573
+9,337.0,Priced plan,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,4.8894
+9,337.0,Priced plan,P20,83,1.36,yes,10.5,2x4.5h,9.0,10.5,0.11,0.11
+9,337.0,Priced plan,P21,60,0.86,yes,20.7,2x3h,6.0,7.5,0.2023,0.0647
+9,337.0,Priced plan,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,1.1935
+9,337.0,Priced plan,P23,95,1.84,yes,5.2,2x4h,8.0,9.5,0.2402,0.1936
+9,337.0,Priced plan,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,1.3078
+9,337.0,Priced plan,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,4.8861
+9,337.0,Priced plan,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.0
+9,337.0,Priced plan,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.0
+9,337.0,Priced plan,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,4.2548
+9,337.0,Priced plan,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.0
+9,337.0,Priced plan,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,2.8129
+9,337.0,Priced plan inside a floor,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,3.1949
+9,337.0,Priced plan inside a floor,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,1.9432
+9,337.0,Priced plan inside a floor,P03,59,0.68,yes,5.0,2x2h,4.0,5.5,0.038,0.0
+9,337.0,Priced plan inside a floor,P04,92,1.44,yes,14.7,2x3h,6.0,7.5,0.0432,0.0
+9,337.0,Priced plan inside a floor,P05,110,1.13,yes,18.5,2x3h,6.0,7.5,0.3927,0.2235
+9,337.0,Priced plan inside a floor,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.2045
+9,337.0,Priced plan inside a floor,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,6.4997
+9,337.0,Priced plan inside a floor,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.0259
+9,337.0,Priced plan inside a floor,P09,61,1.49,yes,25.7,2x4h,8.0,9.5,0.0158,0.0021
+9,337.0,Priced plan inside a floor,P10,69,2.72,yes,21.3,4x3h,12.0,15.0,0.0005,0.7349
+9,337.0,Priced plan inside a floor,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,1.5408
+9,337.0,Priced plan inside a floor,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,3.0808
+9,337.0,Priced plan inside a floor,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+9,337.0,Priced plan inside a floor,P14,68,1.91,yes,26.5,4x2.5h,10.0,13.0,0.1439,0.5192
+9,337.0,Priced plan inside a floor,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,1.2614
+9,337.0,Priced plan inside a floor,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,1.8978
+9,337.0,Priced plan inside a floor,P17,94,1.26,no,30.5,4x2.5h,10.0,13.0,0.1543,0.5169
+9,337.0,Priced plan inside a floor,P18,87,0.8,no,35.1,2x4h,8.0,9.5,0.3061,0.2573
+9,337.0,Priced plan inside a floor,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,4.8894
+9,337.0,Priced plan inside a floor,P20,83,1.36,yes,10.5,2x4.5h,9.0,10.5,0.11,0.11
+9,337.0,Priced plan inside a floor,P21,60,0.86,yes,20.7,2x3h,6.0,7.5,0.2023,0.0647
+9,337.0,Priced plan inside a floor,P22,61,1.72,no,19.7,4x3h,12.0,15.0,0.0815,1.1935
+9,337.0,Priced plan inside a floor,P23,95,1.84,yes,5.2,2x4h,8.0,9.5,0.2402,0.1936
+9,337.0,Priced plan inside a floor,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,1.3078
+9,337.0,Priced plan inside a floor,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,4.8861
+9,337.0,Priced plan inside a floor,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.0
+9,337.0,Priced plan inside a floor,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.0
+9,337.0,Priced plan inside a floor,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,4.2548
+9,337.0,Priced plan inside a floor,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.0
+9,337.0,Priced plan inside a floor,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,2.8129
+10,329.8,One rule for everybody,P01,102,2.81,yes,28.4,2x4.5h,9.0,10.5,3.1949,3.1949
+10,329.8,One rule for everybody,P02,112,1.8,no,21.9,2x4.5h,9.0,10.5,1.9432,1.9432
+10,329.8,One rule for everybody,P03,59,0.68,yes,5.0,2x4.5h,9.0,10.5,0.0,0.0
+10,329.8,One rule for everybody,P04,92,1.44,yes,14.7,2x4.5h,9.0,10.5,0.0,0.0
+10,329.8,One rule for everybody,P05,110,1.13,yes,18.5,2x4.5h,9.0,10.5,0.2235,0.2235
+10,329.8,One rule for everybody,P06,93,0.51,yes,15.3,2x4.5h,9.0,10.5,0.2045,0.2045
+10,329.8,One rule for everybody,P07,73,3.0,no,28.9,2x4.5h,9.0,10.5,6.4997,6.4997
+10,329.8,One rule for everybody,P08,95,1.19,yes,11.4,2x4.5h,9.0,10.5,0.0259,0.0259
+10,329.8,One rule for everybody,P09,61,1.49,yes,25.7,2x4.5h,9.0,10.5,0.0021,0.0021
+10,329.8,One rule for everybody,P10,69,2.72,yes,21.3,2x4.5h,9.0,10.5,0.7349,0.7349
+10,329.8,One rule for everybody,P11,83,1.72,no,27.1,2x4.5h,9.0,10.5,1.5408,1.5408
+10,329.8,One rule for everybody,P12,89,2.25,no,32.0,2x4.5h,9.0,10.5,3.0808,3.0808
+10,329.8,One rule for everybody,P13,65,1.58,yes,12.1,2x4.5h,9.0,10.5,0.0,0.0
+10,329.8,One rule for everybody,P14,68,1.91,yes,26.5,2x4.5h,9.0,10.5,0.5192,0.5192
+10,329.8,One rule for everybody,P15,77,2.25,yes,20.8,2x4.5h,9.0,10.5,1.2614,1.2614
+10,329.8,One rule for everybody,P16,58,1.95,no,34.2,2x4.5h,9.0,10.5,1.8978,1.8978
+10,329.8,One rule for everybody,P17,94,1.26,no,30.5,2x4.5h,9.0,10.5,0.5169,0.5169
+10,329.8,One rule for everybody,P18,87,0.8,no,35.1,2x4.5h,9.0,10.5,0.2573,0.2573
+10,329.8,One rule for everybody,P19,85,2.68,no,24.0,2x4.5h,9.0,10.5,4.8894,4.8894
+10,329.8,One rule for everybody,P20,83,1.36,yes,10.5,2x4.5h,9.0,10.5,0.11,0.11
+10,329.8,One rule for everybody,P21,60,0.86,yes,20.7,2x4.5h,9.0,10.5,0.0647,0.0647
+10,329.8,One rule for everybody,P22,61,1.72,no,19.7,2x4.5h,9.0,10.5,1.1935,1.1935
+10,329.8,One rule for everybody,P23,95,1.84,yes,5.2,2x4.5h,9.0,10.5,0.1936,0.1936
+10,329.8,One rule for everybody,P24,92,1.6,no,35.9,2x4.5h,9.0,10.5,1.3078,1.3078
+10,329.8,One rule for everybody,P25,76,2.75,no,35.5,2x4.5h,9.0,10.5,4.8861,4.8861
+10,329.8,One rule for everybody,P26,92,0.5,yes,16.3,2x4.5h,9.0,10.5,0.0,0.0
+10,329.8,One rule for everybody,P27,98,0.95,yes,12.6,2x4.5h,9.0,10.5,0.0,0.0
+10,329.8,One rule for everybody,P28,47,2.0,no,29.3,2x4.5h,9.0,10.5,4.2548,4.2548
+10,329.8,One rule for everybody,P29,56,2.08,yes,18.2,2x4.5h,9.0,10.5,0.0,0.0
+10,329.8,One rule for everybody,P30,82,2.17,no,27.2,2x4.5h,9.0,10.5,2.8129,2.8129
+10,329.8,Priced plan,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,3.1949
+10,329.8,Priced plan,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,1.9432
+10,329.8,Priced plan,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.0
+10,329.8,Priced plan,P04,92,1.44,yes,14.7,2x3h,6.0,7.5,0.0432,0.0
+10,329.8,Priced plan,P05,110,1.13,yes,18.5,2x3h,6.0,7.5,0.3927,0.2235
+10,329.8,Priced plan,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.2045
+10,329.8,Priced plan,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,6.4997
+10,329.8,Priced plan,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.0259
+10,329.8,Priced plan,P09,61,1.49,yes,25.7,2x4h,8.0,9.5,0.0158,0.0021
+10,329.8,Priced plan,P10,69,2.72,yes,21.3,4x2.5h,10.0,13.0,0.2466,0.7349
+10,329.8,Priced plan,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,1.5408
+10,329.8,Priced plan,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,3.0808
+10,329.8,Priced plan,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+10,329.8,Priced plan,P14,68,1.91,yes,26.5,4x2.5h,10.0,13.0,0.1439,0.5192
+10,329.8,Priced plan,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,1.2614
+10,329.8,Priced plan,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,1.8978
+10,329.8,Priced plan,P17,94,1.26,no,30.5,2x4.5h,9.0,10.5,0.5169,0.5169
+10,329.8,Priced plan,P18,87,0.8,no,35.1,2x4h,8.0,9.5,0.3061,0.2573
+10,329.8,Priced plan,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,4.8894
+10,329.8,Priced plan,P20,83,1.36,yes,10.5,2x4.5h,9.0,10.5,0.11,0.11
+10,329.8,Priced plan,P21,60,0.86,yes,20.7,2x3h,6.0,7.5,0.2023,0.0647
+10,329.8,Priced plan,P22,61,1.72,no,19.7,4x2.5h,10.0,13.0,0.3701,1.1935
+10,329.8,Priced plan,P23,95,1.84,yes,5.2,2x4h,8.0,9.5,0.2402,0.1936
+10,329.8,Priced plan,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,1.3078
+10,329.8,Priced plan,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,4.8861
+10,329.8,Priced plan,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.0
+10,329.8,Priced plan,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.0
+10,329.8,Priced plan,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,4.2548
+10,329.8,Priced plan,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.0
+10,329.8,Priced plan,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,2.8129
+10,329.8,Priced plan inside a floor,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,3.1949
+10,329.8,Priced plan inside a floor,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,1.9432
+10,329.8,Priced plan inside a floor,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.0
+10,329.8,Priced plan inside a floor,P04,92,1.44,yes,14.7,2x3h,6.0,7.5,0.0432,0.0
+10,329.8,Priced plan inside a floor,P05,110,1.13,yes,18.5,2x3h,6.0,7.5,0.3927,0.2235
+10,329.8,Priced plan inside a floor,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.2045
+10,329.8,Priced plan inside a floor,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,6.4997
+10,329.8,Priced plan inside a floor,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.0259
+10,329.8,Priced plan inside a floor,P09,61,1.49,yes,25.7,2x4h,8.0,9.5,0.0158,0.0021
+10,329.8,Priced plan inside a floor,P10,69,2.72,yes,21.3,4x2.5h,10.0,13.0,0.2466,0.7349
+10,329.8,Priced plan inside a floor,P11,83,1.72,no,27.1,4x3h,12.0,15.0,0.0807,1.5408
+10,329.8,Priced plan inside a floor,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,3.0808
+10,329.8,Priced plan inside a floor,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+10,329.8,Priced plan inside a floor,P14,68,1.91,yes,26.5,4x2.5h,10.0,13.0,0.1439,0.5192
+10,329.8,Priced plan inside a floor,P15,77,2.25,yes,20.8,4x3h,12.0,15.0,0.1148,1.2614
+10,329.8,Priced plan inside a floor,P16,58,1.95,no,34.2,4x3h,12.0,15.0,0.2561,1.8978
+10,329.8,Priced plan inside a floor,P17,94,1.26,no,30.5,2x4.5h,9.0,10.5,0.5169,0.5169
+10,329.8,Priced plan inside a floor,P18,87,0.8,no,35.1,2x4h,8.0,9.5,0.3061,0.2573
+10,329.8,Priced plan inside a floor,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,4.8894
+10,329.8,Priced plan inside a floor,P20,83,1.36,yes,10.5,2x4.5h,9.0,10.5,0.11,0.11
+10,329.8,Priced plan inside a floor,P21,60,0.86,yes,20.7,2x3h,6.0,7.5,0.2023,0.0647
+10,329.8,Priced plan inside a floor,P22,61,1.72,no,19.7,4x2.5h,10.0,13.0,0.3701,1.1935
+10,329.8,Priced plan inside a floor,P23,95,1.84,yes,5.2,2x4h,8.0,9.5,0.2402,0.1936
+10,329.8,Priced plan inside a floor,P24,92,1.6,no,35.9,4x3h,12.0,15.0,0.0026,1.3078
+10,329.8,Priced plan inside a floor,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,4.8861
+10,329.8,Priced plan inside a floor,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.0
+10,329.8,Priced plan inside a floor,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.0
+10,329.8,Priced plan inside a floor,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,4.2548
+10,329.8,Priced plan inside a floor,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.0
+10,329.8,Priced plan inside a floor,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,2.8129
+11,314.0,One rule for everybody,P01,102,2.81,yes,28.4,2x4h,8.0,9.5,4.7112,4.7112
+11,314.0,One rule for everybody,P02,112,1.8,no,21.9,2x4h,8.0,9.5,2.7707,2.7707
+11,314.0,One rule for everybody,P03,59,0.68,yes,5.0,2x4h,8.0,9.5,0.0,0.0
+11,314.0,One rule for everybody,P04,92,1.44,yes,14.7,2x4h,8.0,9.5,0.0,0.0
+11,314.0,One rule for everybody,P05,110,1.13,yes,18.5,2x4h,8.0,9.5,0.2712,0.2712
+11,314.0,One rule for everybody,P06,93,0.51,yes,15.3,2x4h,8.0,9.5,0.2509,0.2509
+11,314.0,One rule for everybody,P07,73,3.0,no,28.9,2x4h,8.0,9.5,9.9584,9.9584
+11,314.0,One rule for everybody,P08,95,1.19,yes,11.4,2x4h,8.0,9.5,0.0646,0.0646
+11,314.0,One rule for everybody,P09,61,1.49,yes,25.7,2x4h,8.0,9.5,0.0158,0.0158
+11,314.0,One rule for everybody,P10,69,2.72,yes,21.3,2x4h,8.0,9.5,1.09,1.09
+11,314.0,One rule for everybody,P11,83,1.72,no,27.1,2x4h,8.0,9.5,2.2246,2.2246
+11,314.0,One rule for everybody,P12,89,2.25,no,32.0,2x4h,8.0,9.5,4.485,4.485
+11,314.0,One rule for everybody,P13,65,1.58,yes,12.1,2x4h,8.0,9.5,0.0,0.0
+11,314.0,One rule for everybody,P14,68,1.91,yes,26.5,2x4h,8.0,9.5,0.8069,0.8069
+11,314.0,One rule for everybody,P15,77,2.25,yes,20.8,2x4h,8.0,9.5,1.8776,1.8776
+11,314.0,One rule for everybody,P16,58,1.95,no,34.2,2x4h,8.0,9.5,2.822,2.822
+11,314.0,One rule for everybody,P17,94,1.26,no,30.5,2x4h,8.0,9.5,0.8247,0.8247
+11,314.0,One rule for everybody,P18,87,0.8,no,35.1,2x4h,8.0,9.5,0.3061,0.3061
+11,314.0,One rule for everybody,P19,85,2.68,no,24.0,2x4h,8.0,9.5,7.3095,7.3095
+11,314.0,One rule for everybody,P20,83,1.36,yes,10.5,2x4h,8.0,9.5,0.3204,0.3204
+11,314.0,One rule for everybody,P21,60,0.86,yes,20.7,2x4h,8.0,9.5,0.1,0.1
+11,314.0,One rule for everybody,P22,61,1.72,no,19.7,2x4h,8.0,9.5,1.7581,1.7581
+11,314.0,One rule for everybody,P23,95,1.84,yes,5.2,2x4h,8.0,9.5,0.2402,0.2402
+11,314.0,One rule for everybody,P24,92,1.6,no,35.9,2x4h,8.0,9.5,1.9812,1.9812
+11,314.0,One rule for everybody,P25,76,2.75,no,35.5,2x4h,8.0,9.5,7.5659,7.5659
+11,314.0,One rule for everybody,P26,92,0.5,yes,16.3,2x4h,8.0,9.5,0.0,0.0
+11,314.0,One rule for everybody,P27,98,0.95,yes,12.6,2x4h,8.0,9.5,0.0,0.0
+11,314.0,One rule for everybody,P28,47,2.0,no,29.3,2x4h,8.0,9.5,6.6421,6.6421
+11,314.0,One rule for everybody,P29,56,2.08,yes,18.2,2x4h,8.0,9.5,0.0,0.0
+11,314.0,One rule for everybody,P30,82,2.17,no,27.2,2x4h,8.0,9.5,4.0765,4.0765
+11,314.0,Priced plan,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,4.7112
+11,314.0,Priced plan,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,2.7707
+11,314.0,Priced plan,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.0
+11,314.0,Priced plan,P04,92,1.44,yes,14.7,2x3h,6.0,7.5,0.0432,0.0
+11,314.0,Priced plan,P05,110,1.13,yes,18.5,2x3h,6.0,7.5,0.3927,0.2712
+11,314.0,Priced plan,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.2509
+11,314.0,Priced plan,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,9.9584
+11,314.0,Priced plan,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.0646
+11,314.0,Priced plan,P09,61,1.49,yes,25.7,2x4h,8.0,9.5,0.0158,0.0158
+11,314.0,Priced plan,P10,69,2.72,yes,21.3,2x4.5h,9.0,10.5,0.7349,1.09
+11,314.0,Priced plan,P11,83,1.72,no,27.1,4x2.5h,10.0,13.0,0.4735,2.2246
+11,314.0,Priced plan,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,4.485
+11,314.0,Priced plan,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.0
+11,314.0,Priced plan,P14,68,1.91,yes,26.5,2x4.5h,9.0,10.5,0.5192,0.8069
+11,314.0,Priced plan,P15,77,2.25,yes,20.8,4x2.5h,10.0,13.0,0.4215,1.8776
+11,314.0,Priced plan,P16,58,1.95,no,34.2,4x2.5h,10.0,13.0,0.643,2.822
+11,314.0,Priced plan,P17,94,1.26,no,30.5,2x4.5h,9.0,10.5,0.5169,0.8247
+11,314.0,Priced plan,P18,87,0.8,no,35.1,2x4h,8.0,9.5,0.3061,0.3061
+11,314.0,Priced plan,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,7.3095
+11,314.0,Priced plan,P20,83,1.36,yes,10.5,2x4.5h,9.0,10.5,0.11,0.3204
+11,314.0,Priced plan,P21,60,0.86,yes,20.7,2x3h,6.0,7.5,0.2023,0.1
+11,314.0,Priced plan,P22,61,1.72,no,19.7,4x2.5h,10.0,13.0,0.3701,1.7581
+11,314.0,Priced plan,P23,95,1.84,yes,5.2,2x4h,8.0,9.5,0.2402,0.2402
+11,314.0,Priced plan,P24,92,1.6,no,35.9,4x2.5h,10.0,13.0,0.3259,1.9812
+11,314.0,Priced plan,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,7.5659
+11,314.0,Priced plan,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.0
+11,314.0,Priced plan,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.0
+11,314.0,Priced plan,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,6.6421
+11,314.0,Priced plan,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.0
+11,314.0,Priced plan,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,4.0765
+11,314.0,Priced plan inside a floor,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,4.7112
+11,314.0,Priced plan inside a floor,P02,112,1.8,no,21.9,4x3h,12.0,15.0,0.197,2.7707
+11,314.0,Priced plan inside a floor,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.0
+11,314.0,Priced plan inside a floor,P04,92,1.44,yes,14.7,2x3h,6.0,7.5,0.0432,0.0
+11,314.0,Priced plan inside a floor,P05,110,1.13,yes,18.5,2x3h,6.0,7.5,0.3927,0.2712
+11,314.0,Priced plan inside a floor,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.2509
+11,314.0,Priced plan inside a floor,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,9.9584
+11,314.0,Priced plan inside a floor,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.0646
+11,314.0,Priced plan inside a floor,P09,61,1.49,yes,25.7,2x4h,8.0,9.5,0.0158,0.0158
+11,314.0,Priced plan inside a floor,P10,69,2.72,yes,21.3,2x4.5h,9.0,10.5,0.7349,1.09
+11,314.0,Priced plan inside a floor,P11,83,1.72,no,27.1,4x2.5h,10.0,13.0,0.4735,2.2246
+11,314.0,Priced plan inside a floor,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,4.485
+11,314.0,Priced plan inside a floor,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.0
+11,314.0,Priced plan inside a floor,P14,68,1.91,yes,26.5,2x4.5h,9.0,10.5,0.5192,0.8069
+11,314.0,Priced plan inside a floor,P15,77,2.25,yes,20.8,4x2.5h,10.0,13.0,0.4215,1.8776
+11,314.0,Priced plan inside a floor,P16,58,1.95,no,34.2,4x2.5h,10.0,13.0,0.643,2.822
+11,314.0,Priced plan inside a floor,P17,94,1.26,no,30.5,2x4.5h,9.0,10.5,0.5169,0.8247
+11,314.0,Priced plan inside a floor,P18,87,0.8,no,35.1,2x4h,8.0,9.5,0.3061,0.3061
+11,314.0,Priced plan inside a floor,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,7.3095
+11,314.0,Priced plan inside a floor,P20,83,1.36,yes,10.5,2x4.5h,9.0,10.5,0.11,0.3204
+11,314.0,Priced plan inside a floor,P21,60,0.86,yes,20.7,2x3h,6.0,7.5,0.2023,0.1
+11,314.0,Priced plan inside a floor,P22,61,1.72,no,19.7,4x2.5h,10.0,13.0,0.3701,1.7581
+11,314.0,Priced plan inside a floor,P23,95,1.84,yes,5.2,2x4h,8.0,9.5,0.2402,0.2402
+11,314.0,Priced plan inside a floor,P24,92,1.6,no,35.9,4x2.5h,10.0,13.0,0.3259,1.9812
+11,314.0,Priced plan inside a floor,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,7.5659
+11,314.0,Priced plan inside a floor,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.0
+11,314.0,Priced plan inside a floor,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.0
+11,314.0,Priced plan inside a floor,P28,47,2.0,no,29.3,4x3h,12.0,15.0,0.4443,6.6421
+11,314.0,Priced plan inside a floor,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.0
+11,314.0,Priced plan inside a floor,P30,82,2.17,no,27.2,4x3h,12.0,15.0,0.4522,4.0765
+12,299.2,One rule for everybody,P01,102,2.81,yes,28.4,2x4h,8.0,9.5,4.7112,4.7112
+12,299.2,One rule for everybody,P02,112,1.8,no,21.9,2x4h,8.0,9.5,2.7707,2.7707
+12,299.2,One rule for everybody,P03,59,0.68,yes,5.0,2x4h,8.0,9.5,0.0,0.0
+12,299.2,One rule for everybody,P04,92,1.44,yes,14.7,2x4h,8.0,9.5,0.0,0.0
+12,299.2,One rule for everybody,P05,110,1.13,yes,18.5,2x4h,8.0,9.5,0.2712,0.2712
+12,299.2,One rule for everybody,P06,93,0.51,yes,15.3,2x4h,8.0,9.5,0.2509,0.2509
+12,299.2,One rule for everybody,P07,73,3.0,no,28.9,2x4h,8.0,9.5,9.9584,9.9584
+12,299.2,One rule for everybody,P08,95,1.19,yes,11.4,2x4h,8.0,9.5,0.0646,0.0646
+12,299.2,One rule for everybody,P09,61,1.49,yes,25.7,2x4h,8.0,9.5,0.0158,0.0158
+12,299.2,One rule for everybody,P10,69,2.72,yes,21.3,2x4h,8.0,9.5,1.09,1.09
+12,299.2,One rule for everybody,P11,83,1.72,no,27.1,2x4h,8.0,9.5,2.2246,2.2246
+12,299.2,One rule for everybody,P12,89,2.25,no,32.0,2x4h,8.0,9.5,4.485,4.485
+12,299.2,One rule for everybody,P13,65,1.58,yes,12.1,2x4h,8.0,9.5,0.0,0.0
+12,299.2,One rule for everybody,P14,68,1.91,yes,26.5,2x4h,8.0,9.5,0.8069,0.8069
+12,299.2,One rule for everybody,P15,77,2.25,yes,20.8,2x4h,8.0,9.5,1.8776,1.8776
+12,299.2,One rule for everybody,P16,58,1.95,no,34.2,2x4h,8.0,9.5,2.822,2.822
+12,299.2,One rule for everybody,P17,94,1.26,no,30.5,2x4h,8.0,9.5,0.8247,0.8247
+12,299.2,One rule for everybody,P18,87,0.8,no,35.1,2x4h,8.0,9.5,0.3061,0.3061
+12,299.2,One rule for everybody,P19,85,2.68,no,24.0,2x4h,8.0,9.5,7.3095,7.3095
+12,299.2,One rule for everybody,P20,83,1.36,yes,10.5,2x4h,8.0,9.5,0.3204,0.3204
+12,299.2,One rule for everybody,P21,60,0.86,yes,20.7,2x4h,8.0,9.5,0.1,0.1
+12,299.2,One rule for everybody,P22,61,1.72,no,19.7,2x4h,8.0,9.5,1.7581,1.7581
+12,299.2,One rule for everybody,P23,95,1.84,yes,5.2,2x4h,8.0,9.5,0.2402,0.2402
+12,299.2,One rule for everybody,P24,92,1.6,no,35.9,2x4h,8.0,9.5,1.9812,1.9812
+12,299.2,One rule for everybody,P25,76,2.75,no,35.5,2x4h,8.0,9.5,7.5659,7.5659
+12,299.2,One rule for everybody,P26,92,0.5,yes,16.3,2x4h,8.0,9.5,0.0,0.0
+12,299.2,One rule for everybody,P27,98,0.95,yes,12.6,2x4h,8.0,9.5,0.0,0.0
+12,299.2,One rule for everybody,P28,47,2.0,no,29.3,2x4h,8.0,9.5,6.6421,6.6421
+12,299.2,One rule for everybody,P29,56,2.08,yes,18.2,2x4h,8.0,9.5,0.0,0.0
+12,299.2,One rule for everybody,P30,82,2.17,no,27.2,2x4h,8.0,9.5,4.0765,4.0765
+12,299.2,Priced plan,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,4.7112
+12,299.2,Priced plan,P02,112,1.8,no,21.9,4x2.5h,10.0,13.0,0.7089,2.7707
+12,299.2,Priced plan,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.0
+12,299.2,Priced plan,P04,92,1.44,yes,14.7,2x3h,6.0,7.5,0.0432,0.0
+12,299.2,Priced plan,P05,110,1.13,yes,18.5,2x3h,6.0,7.5,0.3927,0.2712
+12,299.2,Priced plan,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.2509
+12,299.2,Priced plan,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,9.9584
+12,299.2,Priced plan,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.0646
+12,299.2,Priced plan,P09,61,1.49,yes,25.7,2x3h,6.0,7.5,0.5152,0.0158
+12,299.2,Priced plan,P10,69,2.72,yes,21.3,2x4.5h,9.0,10.5,0.7349,1.09
+12,299.2,Priced plan,P11,83,1.72,no,27.1,4x2.5h,10.0,13.0,0.4735,2.2246
+12,299.2,Priced plan,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,4.485
+12,299.2,Priced plan,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.0
+12,299.2,Priced plan,P14,68,1.91,yes,26.5,2x4h,8.0,9.5,0.8069,0.8069
+12,299.2,Priced plan,P15,77,2.25,yes,20.8,4x2.5h,10.0,13.0,0.4215,1.8776
+12,299.2,Priced plan,P16,58,1.95,no,34.2,4x2.5h,10.0,13.0,0.643,2.822
+12,299.2,Priced plan,P17,94,1.26,no,30.5,2x4.5h,9.0,10.5,0.5169,0.8247
+12,299.2,Priced plan,P18,87,0.8,no,35.1,2x4h,8.0,9.5,0.3061,0.3061
+12,299.2,Priced plan,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,7.3095
+12,299.2,Priced plan,P20,83,1.36,yes,10.5,2x4h,8.0,9.5,0.3204,0.3204
+12,299.2,Priced plan,P21,60,0.86,yes,20.7,2x3h,6.0,7.5,0.2023,0.1
+12,299.2,Priced plan,P22,61,1.72,no,19.7,4x2.5h,10.0,13.0,0.3701,1.7581
+12,299.2,Priced plan,P23,95,1.84,yes,5.2,2x3h,6.0,7.5,0.756,0.2402
+12,299.2,Priced plan,P24,92,1.6,no,35.9,4x2.5h,10.0,13.0,0.3259,1.9812
+12,299.2,Priced plan,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,7.5659
+12,299.2,Priced plan,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.0
+12,299.2,Priced plan,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.0
+12,299.2,Priced plan,P28,47,2.0,no,29.3,4x2.5h,10.0,13.0,1.0079,6.6421
+12,299.2,Priced plan,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.0
+12,299.2,Priced plan,P30,82,2.17,no,27.2,4x2.5h,10.0,13.0,1.0171,4.0765
+12,299.2,Priced plan inside a floor,P01,102,2.81,yes,28.4,4x3h,12.0,15.0,0.7116,4.7112
+12,299.2,Priced plan inside a floor,P02,112,1.8,no,21.9,4x2.5h,10.0,13.0,0.7089,2.7707
+12,299.2,Priced plan inside a floor,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.0
+12,299.2,Priced plan inside a floor,P04,92,1.44,yes,14.7,2x3h,6.0,7.5,0.0432,0.0
+12,299.2,Priced plan inside a floor,P05,110,1.13,yes,18.5,2x3h,6.0,7.5,0.3927,0.2712
+12,299.2,Priced plan inside a floor,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.2509
+12,299.2,Priced plan inside a floor,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,9.9584
+12,299.2,Priced plan inside a floor,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.0646
+12,299.2,Priced plan inside a floor,P09,61,1.49,yes,25.7,2x3h,6.0,7.5,0.5152,0.0158
+12,299.2,Priced plan inside a floor,P10,69,2.72,yes,21.3,2x4.5h,9.0,10.5,0.7349,1.09
+12,299.2,Priced plan inside a floor,P11,83,1.72,no,27.1,4x2.5h,10.0,13.0,0.4735,2.2246
+12,299.2,Priced plan inside a floor,P12,89,2.25,no,32.0,4x3h,12.0,15.0,0.5548,4.485
+12,299.2,Priced plan inside a floor,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.0
+12,299.2,Priced plan inside a floor,P14,68,1.91,yes,26.5,2x4h,8.0,9.5,0.8069,0.8069
+12,299.2,Priced plan inside a floor,P15,77,2.25,yes,20.8,4x2.5h,10.0,13.0,0.4215,1.8776
+12,299.2,Priced plan inside a floor,P16,58,1.95,no,34.2,4x2.5h,10.0,13.0,0.643,2.822
+12,299.2,Priced plan inside a floor,P17,94,1.26,no,30.5,2x4.5h,9.0,10.5,0.5169,0.8247
+12,299.2,Priced plan inside a floor,P18,87,0.8,no,35.1,2x4h,8.0,9.5,0.3061,0.3061
+12,299.2,Priced plan inside a floor,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,7.3095
+12,299.2,Priced plan inside a floor,P20,83,1.36,yes,10.5,2x4h,8.0,9.5,0.3204,0.3204
+12,299.2,Priced plan inside a floor,P21,60,0.86,yes,20.7,2x3h,6.0,7.5,0.2023,0.1
+12,299.2,Priced plan inside a floor,P22,61,1.72,no,19.7,4x2.5h,10.0,13.0,0.3701,1.7581
+12,299.2,Priced plan inside a floor,P23,95,1.84,yes,5.2,2x3h,6.0,7.5,0.756,0.2402
+12,299.2,Priced plan inside a floor,P24,92,1.6,no,35.9,4x2.5h,10.0,13.0,0.3259,1.9812
+12,299.2,Priced plan inside a floor,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,7.5659
+12,299.2,Priced plan inside a floor,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.0
+12,299.2,Priced plan inside a floor,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.0
+12,299.2,Priced plan inside a floor,P28,47,2.0,no,29.3,4x2.5h,10.0,13.0,1.0079,6.6421
+12,299.2,Priced plan inside a floor,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.0
+12,299.2,Priced plan inside a floor,P30,82,2.17,no,27.2,4x2.5h,10.0,13.0,1.0171,4.0765
+13,275.8,One rule for everybody,P01,102,2.81,yes,28.4,2x3h,6.0,7.5,13.173,13.173
+13,275.8,One rule for everybody,P02,112,1.8,no,21.9,2x3h,6.0,7.5,6.7122,6.7122
+13,275.8,One rule for everybody,P03,59,0.68,yes,5.0,2x3h,6.0,7.5,0.0,0.0
+13,275.8,One rule for everybody,P04,92,1.44,yes,14.7,2x3h,6.0,7.5,0.0432,0.0432
+13,275.8,One rule for everybody,P05,110,1.13,yes,18.5,2x3h,6.0,7.5,0.3927,0.3927
+13,275.8,One rule for everybody,P06,93,0.51,yes,15.3,2x3h,6.0,7.5,0.3737,0.3737
+13,275.8,One rule for everybody,P07,73,3.0,no,28.9,2x3h,6.0,7.5,52.7057,52.7057
+13,275.8,One rule for everybody,P08,95,1.19,yes,11.4,2x3h,6.0,7.5,0.1692,0.1692
+13,275.8,One rule for everybody,P09,61,1.49,yes,25.7,2x3h,6.0,7.5,0.5152,0.5152
+13,275.8,One rule for everybody,P10,69,2.72,yes,21.3,2x3h,6.0,7.5,2.6433,2.6433
+13,275.8,One rule for everybody,P11,83,1.72,no,27.1,2x3h,6.0,7.5,5.883,5.883
+13,275.8,One rule for everybody,P12,89,2.25,no,32.0,2x3h,6.0,7.5,13.3244,13.3244
+13,275.8,One rule for everybody,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+13,275.8,One rule for everybody,P14,68,1.91,yes,26.5,2x3h,6.0,7.5,2.1802,2.1802
+13,275.8,One rule for everybody,P15,77,2.25,yes,20.8,2x3h,6.0,7.5,4.8317,4.8317
+13,275.8,One rule for everybody,P16,58,1.95,no,34.2,2x3h,6.0,7.5,18.3012,18.3012
+13,275.8,One rule for everybody,P17,94,1.26,no,30.5,2x3h,6.0,7.5,3.0734,3.0734
+13,275.8,One rule for everybody,P18,87,0.8,no,35.1,2x3h,6.0,7.5,2.1561,2.1561
+13,275.8,One rule for everybody,P19,85,2.68,no,24.0,2x3h,6.0,7.5,21.9076,21.9076
+13,275.8,One rule for everybody,P20,83,1.36,yes,10.5,2x3h,6.0,7.5,1.186,1.186
+13,275.8,One rule for everybody,P21,60,0.86,yes,20.7,2x3h,6.0,7.5,0.2023,0.2023
+13,275.8,One rule for everybody,P22,61,1.72,no,19.7,2x3h,6.0,7.5,4.4456,4.4456
+13,275.8,One rule for everybody,P23,95,1.84,yes,5.2,2x3h,6.0,7.5,0.756,0.756
+13,275.8,One rule for everybody,P24,92,1.6,no,35.9,2x3h,6.0,7.5,14.5881,14.5881
+13,275.8,One rule for everybody,P25,76,2.75,no,35.5,2x3h,6.0,7.5,55.4708,55.4708
+13,275.8,One rule for everybody,P26,92,0.5,yes,16.3,2x3h,6.0,7.5,0.0112,0.0112
+13,275.8,One rule for everybody,P27,98,0.95,yes,12.6,2x3h,6.0,7.5,0.0,0.0
+13,275.8,One rule for everybody,P28,47,2.0,no,29.3,2x3h,6.0,7.5,33.7826,33.7826
+13,275.8,One rule for everybody,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.004
+13,275.8,One rule for everybody,P30,82,2.17,no,27.2,2x3h,6.0,7.5,10.8959,10.8959
+13,275.8,Priced plan,P01,102,2.81,yes,28.4,4x2.5h,10.0,13.0,1.3818,13.173
+13,275.8,Priced plan,P02,112,1.8,no,21.9,4x2.5h,10.0,13.0,0.7089,6.7122
+13,275.8,Priced plan,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.0
+13,275.8,Priced plan,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.0432
+13,275.8,Priced plan,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,0.3927
+13,275.8,Priced plan,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.3737
+13,275.8,Priced plan,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,52.7057
+13,275.8,Priced plan,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.1692
+13,275.8,Priced plan,P09,61,1.49,yes,25.7,2x3h,6.0,7.5,0.5152,0.5152
+13,275.8,Priced plan,P10,69,2.72,yes,21.3,2x4h,8.0,9.5,1.09,2.6433
+13,275.8,Priced plan,P11,83,1.72,no,27.1,2x4.5h,9.0,10.5,1.5408,5.883
+13,275.8,Priced plan,P12,89,2.25,no,32.0,4x2.5h,10.0,13.0,1.1603,13.3244
+13,275.8,Priced plan,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.0
+13,275.8,Priced plan,P14,68,1.91,yes,26.5,2x4h,8.0,9.5,0.8069,2.1802
+13,275.8,Priced plan,P15,77,2.25,yes,20.8,2x4.5h,9.0,10.5,1.2614,4.8317
+13,275.8,Priced plan,P16,58,1.95,no,34.2,4x2.5h,10.0,13.0,0.643,18.3012
+13,275.8,Priced plan,P17,94,1.26,no,30.5,2x4h,8.0,9.5,0.8247,3.0734
+13,275.8,Priced plan,P18,87,0.8,no,35.1,2x4h,8.0,9.5,0.3061,2.1561
+13,275.8,Priced plan,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,21.9076
+13,275.8,Priced plan,P20,83,1.36,yes,10.5,2x3h,6.0,7.5,1.186,1.186
+13,275.8,Priced plan,P21,60,0.86,yes,20.7,2x3h,6.0,7.5,0.2023,0.2023
+13,275.8,Priced plan,P22,61,1.72,no,19.7,2x4.5h,9.0,10.5,1.1935,4.4456
+13,275.8,Priced plan,P23,95,1.84,yes,5.2,2x3h,6.0,7.5,0.756,0.756
+13,275.8,Priced plan,P24,92,1.6,no,35.9,2x4.5h,9.0,10.5,1.3078,14.5881
+13,275.8,Priced plan,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,55.4708
+13,275.8,Priced plan,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.0112
+13,275.8,Priced plan,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.0
+13,275.8,Priced plan,P28,47,2.0,no,29.3,4x2.5h,10.0,13.0,1.0079,33.7826
+13,275.8,Priced plan,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.004
+13,275.8,Priced plan,P30,82,2.17,no,27.2,4x2.5h,10.0,13.0,1.0171,10.8959
+13,275.8,Priced plan inside a floor,P01,102,2.81,yes,28.4,4x2.5h,10.0,13.0,1.3818,13.173
+13,275.8,Priced plan inside a floor,P02,112,1.8,no,21.9,4x2.5h,10.0,13.0,0.7089,6.7122
+13,275.8,Priced plan inside a floor,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.0
+13,275.8,Priced plan inside a floor,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.0432
+13,275.8,Priced plan inside a floor,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,0.3927
+13,275.8,Priced plan inside a floor,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.3737
+13,275.8,Priced plan inside a floor,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,52.7057
+13,275.8,Priced plan inside a floor,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.1692
+13,275.8,Priced plan inside a floor,P09,61,1.49,yes,25.7,2x3h,6.0,7.5,0.5152,0.5152
+13,275.8,Priced plan inside a floor,P10,69,2.72,yes,21.3,2x4h,8.0,9.5,1.09,2.6433
+13,275.8,Priced plan inside a floor,P11,83,1.72,no,27.1,2x4.5h,9.0,10.5,1.5408,5.883
+13,275.8,Priced plan inside a floor,P12,89,2.25,no,32.0,4x2.5h,10.0,13.0,1.1603,13.3244
+13,275.8,Priced plan inside a floor,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.0
+13,275.8,Priced plan inside a floor,P14,68,1.91,yes,26.5,2x4h,8.0,9.5,0.8069,2.1802
+13,275.8,Priced plan inside a floor,P15,77,2.25,yes,20.8,2x4.5h,9.0,10.5,1.2614,4.8317
+13,275.8,Priced plan inside a floor,P16,58,1.95,no,34.2,4x2.5h,10.0,13.0,0.643,18.3012
+13,275.8,Priced plan inside a floor,P17,94,1.26,no,30.5,2x4h,8.0,9.5,0.8247,3.0734
+13,275.8,Priced plan inside a floor,P18,87,0.8,no,35.1,2x4h,8.0,9.5,0.3061,2.1561
+13,275.8,Priced plan inside a floor,P19,85,2.68,no,24.0,4x3h,12.0,15.0,1.1912,21.9076
+13,275.8,Priced plan inside a floor,P20,83,1.36,yes,10.5,2x3h,6.0,7.5,1.186,1.186
+13,275.8,Priced plan inside a floor,P21,60,0.86,yes,20.7,2x3h,6.0,7.5,0.2023,0.2023
+13,275.8,Priced plan inside a floor,P22,61,1.72,no,19.7,2x4.5h,9.0,10.5,1.1935,4.4456
+13,275.8,Priced plan inside a floor,P23,95,1.84,yes,5.2,2x3h,6.0,7.5,0.756,0.756
+13,275.8,Priced plan inside a floor,P24,92,1.6,no,35.9,2x4.5h,9.0,10.5,1.3078,14.5881
+13,275.8,Priced plan inside a floor,P25,76,2.75,no,35.5,4x3h,12.0,15.0,1.3194,55.4708
+13,275.8,Priced plan inside a floor,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.0112
+13,275.8,Priced plan inside a floor,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.0
+13,275.8,Priced plan inside a floor,P28,47,2.0,no,29.3,4x2.5h,10.0,13.0,1.0079,33.7826
+13,275.8,Priced plan inside a floor,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.004
+13,275.8,Priced plan inside a floor,P30,82,2.17,no,27.2,4x2.5h,10.0,13.0,1.0171,10.8959
+14,262.8,One rule for everybody,P01,102,2.81,yes,28.4,2x3h,6.0,7.5,13.173,13.173
+14,262.8,One rule for everybody,P02,112,1.8,no,21.9,2x3h,6.0,7.5,6.7122,6.7122
+14,262.8,One rule for everybody,P03,59,0.68,yes,5.0,2x3h,6.0,7.5,0.0,0.0
+14,262.8,One rule for everybody,P04,92,1.44,yes,14.7,2x3h,6.0,7.5,0.0432,0.0432
+14,262.8,One rule for everybody,P05,110,1.13,yes,18.5,2x3h,6.0,7.5,0.3927,0.3927
+14,262.8,One rule for everybody,P06,93,0.51,yes,15.3,2x3h,6.0,7.5,0.3737,0.3737
+14,262.8,One rule for everybody,P07,73,3.0,no,28.9,2x3h,6.0,7.5,52.7057,52.7057
+14,262.8,One rule for everybody,P08,95,1.19,yes,11.4,2x3h,6.0,7.5,0.1692,0.1692
+14,262.8,One rule for everybody,P09,61,1.49,yes,25.7,2x3h,6.0,7.5,0.5152,0.5152
+14,262.8,One rule for everybody,P10,69,2.72,yes,21.3,2x3h,6.0,7.5,2.6433,2.6433
+14,262.8,One rule for everybody,P11,83,1.72,no,27.1,2x3h,6.0,7.5,5.883,5.883
+14,262.8,One rule for everybody,P12,89,2.25,no,32.0,2x3h,6.0,7.5,13.3244,13.3244
+14,262.8,One rule for everybody,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+14,262.8,One rule for everybody,P14,68,1.91,yes,26.5,2x3h,6.0,7.5,2.1802,2.1802
+14,262.8,One rule for everybody,P15,77,2.25,yes,20.8,2x3h,6.0,7.5,4.8317,4.8317
+14,262.8,One rule for everybody,P16,58,1.95,no,34.2,2x3h,6.0,7.5,18.3012,18.3012
+14,262.8,One rule for everybody,P17,94,1.26,no,30.5,2x3h,6.0,7.5,3.0734,3.0734
+14,262.8,One rule for everybody,P18,87,0.8,no,35.1,2x3h,6.0,7.5,2.1561,2.1561
+14,262.8,One rule for everybody,P19,85,2.68,no,24.0,2x3h,6.0,7.5,21.9076,21.9076
+14,262.8,One rule for everybody,P20,83,1.36,yes,10.5,2x3h,6.0,7.5,1.186,1.186
+14,262.8,One rule for everybody,P21,60,0.86,yes,20.7,2x3h,6.0,7.5,0.2023,0.2023
+14,262.8,One rule for everybody,P22,61,1.72,no,19.7,2x3h,6.0,7.5,4.4456,4.4456
+14,262.8,One rule for everybody,P23,95,1.84,yes,5.2,2x3h,6.0,7.5,0.756,0.756
+14,262.8,One rule for everybody,P24,92,1.6,no,35.9,2x3h,6.0,7.5,14.5881,14.5881
+14,262.8,One rule for everybody,P25,76,2.75,no,35.5,2x3h,6.0,7.5,55.4708,55.4708
+14,262.8,One rule for everybody,P26,92,0.5,yes,16.3,2x3h,6.0,7.5,0.0112,0.0112
+14,262.8,One rule for everybody,P27,98,0.95,yes,12.6,2x3h,6.0,7.5,0.0,0.0
+14,262.8,One rule for everybody,P28,47,2.0,no,29.3,2x3h,6.0,7.5,33.7826,33.7826
+14,262.8,One rule for everybody,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.004
+14,262.8,One rule for everybody,P30,82,2.17,no,27.2,2x3h,6.0,7.5,10.8959,10.8959
+14,262.8,Priced plan,P01,102,2.81,yes,28.4,4x2.5h,10.0,13.0,1.3818,13.173
+14,262.8,Priced plan,P02,112,1.8,no,21.9,2x4.5h,9.0,10.5,1.9432,6.7122
+14,262.8,Priced plan,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.0
+14,262.8,Priced plan,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.0432
+14,262.8,Priced plan,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,0.3927
+14,262.8,Priced plan,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.3737
+14,262.8,Priced plan,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,52.7057
+14,262.8,Priced plan,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.1692
+14,262.8,Priced plan,P09,61,1.49,yes,25.7,2x3h,6.0,7.5,0.5152,0.5152
+14,262.8,Priced plan,P10,69,2.72,yes,21.3,2x4h,8.0,9.5,1.09,2.6433
+14,262.8,Priced plan,P11,83,1.72,no,27.1,2x4.5h,9.0,10.5,1.5408,5.883
+14,262.8,Priced plan,P12,89,2.25,no,32.0,4x2.5h,10.0,13.0,1.1603,13.3244
+14,262.8,Priced plan,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.0
+14,262.8,Priced plan,P14,68,1.91,yes,26.5,2x4h,8.0,9.5,0.8069,2.1802
+14,262.8,Priced plan,P15,77,2.25,yes,20.8,2x4h,8.0,9.5,1.8776,4.8317
+14,262.8,Priced plan,P16,58,1.95,no,34.2,2x4.5h,9.0,10.5,1.8978,18.3012
+14,262.8,Priced plan,P17,94,1.26,no,30.5,2x4h,8.0,9.5,0.8247,3.0734
+14,262.8,Priced plan,P18,87,0.8,no,35.1,2x4h,8.0,9.5,0.3061,2.1561
+14,262.8,Priced plan,P19,85,2.68,no,24.0,4x2.5h,10.0,13.0,2.2056,21.9076
+14,262.8,Priced plan,P20,83,1.36,yes,10.5,2x3h,6.0,7.5,1.186,1.186
+14,262.8,Priced plan,P21,60,0.86,yes,20.7,2x2h,4.0,5.5,1.2094,0.2023
+14,262.8,Priced plan,P22,61,1.72,no,19.7,2x4h,8.0,9.5,1.7581,4.4456
+14,262.8,Priced plan,P23,95,1.84,yes,5.2,2x3h,6.0,7.5,0.756,0.756
+14,262.8,Priced plan,P24,92,1.6,no,35.9,2x4.5h,9.0,10.5,1.3078,14.5881
+14,262.8,Priced plan,P25,76,2.75,no,35.5,4x2.5h,10.0,13.0,2.4011,55.4708
+14,262.8,Priced plan,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.0112
+14,262.8,Priced plan,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.0
+14,262.8,Priced plan,P28,47,2.0,no,29.3,4x2.5h,10.0,13.0,1.0079,33.7826
+14,262.8,Priced plan,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.004
+14,262.8,Priced plan,P30,82,2.17,no,27.2,4x2.5h,10.0,13.0,1.0171,10.8959
+14,262.8,Priced plan inside a floor,P01,102,2.81,yes,28.4,4x2.5h,10.0,13.0,1.3818,13.173
+14,262.8,Priced plan inside a floor,P02,112,1.8,no,21.9,2x4.5h,9.0,10.5,1.9432,6.7122
+14,262.8,Priced plan inside a floor,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.0
+14,262.8,Priced plan inside a floor,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.0432
+14,262.8,Priced plan inside a floor,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,0.3927
+14,262.8,Priced plan inside a floor,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.3737
+14,262.8,Priced plan inside a floor,P07,73,3.0,no,28.9,4x3h,12.0,15.0,1.8366,52.7057
+14,262.8,Priced plan inside a floor,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.1692
+14,262.8,Priced plan inside a floor,P09,61,1.49,yes,25.7,2x3h,6.0,7.5,0.5152,0.5152
+14,262.8,Priced plan inside a floor,P10,69,2.72,yes,21.3,2x4h,8.0,9.5,1.09,2.6433
+14,262.8,Priced plan inside a floor,P11,83,1.72,no,27.1,2x4.5h,9.0,10.5,1.5408,5.883
+14,262.8,Priced plan inside a floor,P12,89,2.25,no,32.0,4x2.5h,10.0,13.0,1.1603,13.3244
+14,262.8,Priced plan inside a floor,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.0
+14,262.8,Priced plan inside a floor,P14,68,1.91,yes,26.5,2x4h,8.0,9.5,0.8069,2.1802
+14,262.8,Priced plan inside a floor,P15,77,2.25,yes,20.8,2x4h,8.0,9.5,1.8776,4.8317
+14,262.8,Priced plan inside a floor,P16,58,1.95,no,34.2,2x4.5h,9.0,10.5,1.8978,18.3012
+14,262.8,Priced plan inside a floor,P17,94,1.26,no,30.5,2x4h,8.0,9.5,0.8247,3.0734
+14,262.8,Priced plan inside a floor,P18,87,0.8,no,35.1,2x4h,8.0,9.5,0.3061,2.1561
+14,262.8,Priced plan inside a floor,P19,85,2.68,no,24.0,4x2.5h,10.0,13.0,2.2056,21.9076
+14,262.8,Priced plan inside a floor,P20,83,1.36,yes,10.5,2x3h,6.0,7.5,1.186,1.186
+14,262.8,Priced plan inside a floor,P21,60,0.86,yes,20.7,2x2h,4.0,5.5,1.2094,0.2023
+14,262.8,Priced plan inside a floor,P22,61,1.72,no,19.7,2x4h,8.0,9.5,1.7581,4.4456
+14,262.8,Priced plan inside a floor,P23,95,1.84,yes,5.2,2x3h,6.0,7.5,0.756,0.756
+14,262.8,Priced plan inside a floor,P24,92,1.6,no,35.9,2x4.5h,9.0,10.5,1.3078,14.5881
+14,262.8,Priced plan inside a floor,P25,76,2.75,no,35.5,4x2.5h,10.0,13.0,2.4011,55.4708
+14,262.8,Priced plan inside a floor,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.0112
+14,262.8,Priced plan inside a floor,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.0
+14,262.8,Priced plan inside a floor,P28,47,2.0,no,29.3,4x2.5h,10.0,13.0,1.0079,33.7826
+14,262.8,Priced plan inside a floor,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.004
+14,262.8,Priced plan inside a floor,P30,82,2.17,no,27.2,4x2.5h,10.0,13.0,1.0171,10.8959
+15,243.5,One rule for everybody,P01,102,2.81,yes,28.4,2x3h,6.0,7.5,13.173,13.173
+15,243.5,One rule for everybody,P02,112,1.8,no,21.9,2x3h,6.0,7.5,6.7122,6.7122
+15,243.5,One rule for everybody,P03,59,0.68,yes,5.0,2x3h,6.0,7.5,0.0,0.0
+15,243.5,One rule for everybody,P04,92,1.44,yes,14.7,2x3h,6.0,7.5,0.0432,0.0432
+15,243.5,One rule for everybody,P05,110,1.13,yes,18.5,2x3h,6.0,7.5,0.3927,0.3927
+15,243.5,One rule for everybody,P06,93,0.51,yes,15.3,2x3h,6.0,7.5,0.3737,0.3737
+15,243.5,One rule for everybody,P07,73,3.0,no,28.9,2x3h,6.0,7.5,52.7057,52.7057
+15,243.5,One rule for everybody,P08,95,1.19,yes,11.4,2x3h,6.0,7.5,0.1692,0.1692
+15,243.5,One rule for everybody,P09,61,1.49,yes,25.7,2x3h,6.0,7.5,0.5152,0.5152
+15,243.5,One rule for everybody,P10,69,2.72,yes,21.3,2x3h,6.0,7.5,2.6433,2.6433
+15,243.5,One rule for everybody,P11,83,1.72,no,27.1,2x3h,6.0,7.5,5.883,5.883
+15,243.5,One rule for everybody,P12,89,2.25,no,32.0,2x3h,6.0,7.5,13.3244,13.3244
+15,243.5,One rule for everybody,P13,65,1.58,yes,12.1,2x3h,6.0,7.5,0.0,0.0
+15,243.5,One rule for everybody,P14,68,1.91,yes,26.5,2x3h,6.0,7.5,2.1802,2.1802
+15,243.5,One rule for everybody,P15,77,2.25,yes,20.8,2x3h,6.0,7.5,4.8317,4.8317
+15,243.5,One rule for everybody,P16,58,1.95,no,34.2,2x3h,6.0,7.5,18.3012,18.3012
+15,243.5,One rule for everybody,P17,94,1.26,no,30.5,2x3h,6.0,7.5,3.0734,3.0734
+15,243.5,One rule for everybody,P18,87,0.8,no,35.1,2x3h,6.0,7.5,2.1561,2.1561
+15,243.5,One rule for everybody,P19,85,2.68,no,24.0,2x3h,6.0,7.5,21.9076,21.9076
+15,243.5,One rule for everybody,P20,83,1.36,yes,10.5,2x3h,6.0,7.5,1.186,1.186
+15,243.5,One rule for everybody,P21,60,0.86,yes,20.7,2x3h,6.0,7.5,0.2023,0.2023
+15,243.5,One rule for everybody,P22,61,1.72,no,19.7,2x3h,6.0,7.5,4.4456,4.4456
+15,243.5,One rule for everybody,P23,95,1.84,yes,5.2,2x3h,6.0,7.5,0.756,0.756
+15,243.5,One rule for everybody,P24,92,1.6,no,35.9,2x3h,6.0,7.5,14.5881,14.5881
+15,243.5,One rule for everybody,P25,76,2.75,no,35.5,2x3h,6.0,7.5,55.4708,55.4708
+15,243.5,One rule for everybody,P26,92,0.5,yes,16.3,2x3h,6.0,7.5,0.0112,0.0112
+15,243.5,One rule for everybody,P27,98,0.95,yes,12.6,2x3h,6.0,7.5,0.0,0.0
+15,243.5,One rule for everybody,P28,47,2.0,no,29.3,2x3h,6.0,7.5,33.7826,33.7826
+15,243.5,One rule for everybody,P29,56,2.08,yes,18.2,2x3h,6.0,7.5,0.004,0.004
+15,243.5,One rule for everybody,P30,82,2.17,no,27.2,2x3h,6.0,7.5,10.8959,10.8959
+15,243.5,Priced plan,P01,102,2.81,yes,28.4,2x4.5h,9.0,10.5,3.1949,13.173
+15,243.5,Priced plan,P02,112,1.8,no,21.9,2x4h,8.0,9.5,2.7707,6.7122
+15,243.5,Priced plan,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.0
+15,243.5,Priced plan,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.0432
+15,243.5,Priced plan,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,0.3927
+15,243.5,Priced plan,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.3737
+15,243.5,Priced plan,P07,73,3.0,no,28.9,4x2.5h,10.0,13.0,3.3062,52.7057
+15,243.5,Priced plan,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.1692
+15,243.5,Priced plan,P09,61,1.49,yes,25.7,2x3h,6.0,7.5,0.5152,0.5152
+15,243.5,Priced plan,P10,69,2.72,yes,21.3,2x3h,6.0,7.5,2.6433,2.6433
+15,243.5,Priced plan,P11,83,1.72,no,27.1,2x4h,8.0,9.5,2.2246,5.883
+15,243.5,Priced plan,P12,89,2.25,no,32.0,2x4.5h,9.0,10.5,3.0808,13.3244
+15,243.5,Priced plan,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.0
+15,243.5,Priced plan,P14,68,1.91,yes,26.5,2x3h,6.0,7.5,2.1802,2.1802
+15,243.5,Priced plan,P15,77,2.25,yes,20.8,2x4h,8.0,9.5,1.8776,4.8317
+15,243.5,Priced plan,P16,58,1.95,no,34.2,2x4.5h,9.0,10.5,1.8978,18.3012
+15,243.5,Priced plan,P17,94,1.26,no,30.5,2x4h,8.0,9.5,0.8247,3.0734
+15,243.5,Priced plan,P18,87,0.8,no,35.1,2x4h,8.0,9.5,0.3061,2.1561
+15,243.5,Priced plan,P19,85,2.68,no,24.0,4x2.5h,10.0,13.0,2.2056,21.9076
+15,243.5,Priced plan,P20,83,1.36,yes,10.5,2x3h,6.0,7.5,1.186,1.186
+15,243.5,Priced plan,P21,60,0.86,yes,20.7,2x2h,4.0,5.5,1.2094,0.2023
+15,243.5,Priced plan,P22,61,1.72,no,19.7,2x4h,8.0,9.5,1.7581,4.4456
+15,243.5,Priced plan,P23,95,1.84,yes,5.2,1x4h,4.0,4.75,2.8749,0.756
+15,243.5,Priced plan,P24,92,1.6,no,35.9,2x4h,8.0,9.5,1.9812,14.5881
+15,243.5,Priced plan,P25,76,2.75,no,35.5,4x2.5h,10.0,13.0,2.4011,55.4708
+15,243.5,Priced plan,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.0112
+15,243.5,Priced plan,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.0
+15,243.5,Priced plan,P28,47,2.0,no,29.3,4x2.5h,10.0,13.0,1.0079,33.7826
+15,243.5,Priced plan,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.004
+15,243.5,Priced plan,P30,82,2.17,no,27.2,2x4.5h,9.0,10.5,2.8129,10.8959
+15,243.5,Priced plan inside a floor,P01,102,2.81,yes,28.4,2x4.5h,9.0,10.5,3.1949,13.173
+15,243.5,Priced plan inside a floor,P02,112,1.8,no,21.9,2x4h,8.0,9.5,2.7707,6.7122
+15,243.5,Priced plan inside a floor,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.0
+15,243.5,Priced plan inside a floor,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.0432
+15,243.5,Priced plan inside a floor,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,0.3927
+15,243.5,Priced plan inside a floor,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.3737
+15,243.5,Priced plan inside a floor,P07,73,3.0,no,28.9,4x2.5h,10.0,13.0,3.3062,52.7057
+15,243.5,Priced plan inside a floor,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.1692
+15,243.5,Priced plan inside a floor,P09,61,1.49,yes,25.7,2x3h,6.0,7.5,0.5152,0.5152
+15,243.5,Priced plan inside a floor,P10,69,2.72,yes,21.3,2x3h,6.0,7.5,2.6433,2.6433
+15,243.5,Priced plan inside a floor,P11,83,1.72,no,27.1,2x4h,8.0,9.5,2.2246,5.883
+15,243.5,Priced plan inside a floor,P12,89,2.25,no,32.0,2x4.5h,9.0,10.5,3.0808,13.3244
+15,243.5,Priced plan inside a floor,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.0
+15,243.5,Priced plan inside a floor,P14,68,1.91,yes,26.5,2x3h,6.0,7.5,2.1802,2.1802
+15,243.5,Priced plan inside a floor,P15,77,2.25,yes,20.8,2x4h,8.0,9.5,1.8776,4.8317
+15,243.5,Priced plan inside a floor,P16,58,1.95,no,34.2,2x4.5h,9.0,10.5,1.8978,18.3012
+15,243.5,Priced plan inside a floor,P17,94,1.26,no,30.5,2x4h,8.0,9.5,0.8247,3.0734
+15,243.5,Priced plan inside a floor,P18,87,0.8,no,35.1,2x4h,8.0,9.5,0.3061,2.1561
+15,243.5,Priced plan inside a floor,P19,85,2.68,no,24.0,4x2.5h,10.0,13.0,2.2056,21.9076
+15,243.5,Priced plan inside a floor,P20,83,1.36,yes,10.5,2x3h,6.0,7.5,1.186,1.186
+15,243.5,Priced plan inside a floor,P21,60,0.86,yes,20.7,2x2h,4.0,5.5,1.2094,0.2023
+15,243.5,Priced plan inside a floor,P22,61,1.72,no,19.7,2x4h,8.0,9.5,1.7581,4.4456
+15,243.5,Priced plan inside a floor,P23,95,1.84,yes,5.2,1x4h,4.0,4.75,2.8749,0.756
+15,243.5,Priced plan inside a floor,P24,92,1.6,no,35.9,2x4h,8.0,9.5,1.9812,14.5881
+15,243.5,Priced plan inside a floor,P25,76,2.75,no,35.5,4x2.5h,10.0,13.0,2.4011,55.4708
+15,243.5,Priced plan inside a floor,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.0112
+15,243.5,Priced plan inside a floor,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.0
+15,243.5,Priced plan inside a floor,P28,47,2.0,no,29.3,4x2.5h,10.0,13.0,1.0079,33.7826
+15,243.5,Priced plan inside a floor,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.004
+15,243.5,Priced plan inside a floor,P30,82,2.17,no,27.2,2x4.5h,9.0,10.5,2.8129,10.8959
+16,224.0,One rule for everybody,P01,102,2.81,yes,28.4,1x4h,4.0,4.75,124.0018,124.0018
+16,224.0,One rule for everybody,P02,112,1.8,no,21.9,1x4h,4.0,4.75,20.0094,20.0094
+16,224.0,One rule for everybody,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.1407
+16,224.0,One rule for everybody,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.9526
+16,224.0,One rule for everybody,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,1.5171
+16,224.0,One rule for everybody,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.6247
+16,224.0,One rule for everybody,P07,73,3.0,no,28.9,1x4h,4.0,4.75,586.3305,586.3305
+16,224.0,One rule for everybody,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.403
+16,224.0,One rule for everybody,P09,61,1.49,yes,25.7,1x4h,4.0,4.75,11.0168,11.0168
+16,224.0,One rule for everybody,P10,69,2.72,yes,21.3,1x4h,4.0,4.75,22.9036,22.9036
+16,224.0,One rule for everybody,P11,83,1.72,no,27.1,1x4h,4.0,4.75,63.1984,63.1984
+16,224.0,One rule for everybody,P12,89,2.25,no,32.0,1x4h,4.0,4.75,160.8232,160.8232
+16,224.0,One rule for everybody,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.5398
+16,224.0,One rule for everybody,P14,68,1.91,yes,26.5,1x4h,4.0,4.75,27.5859,27.5859
+16,224.0,One rule for everybody,P15,77,2.25,yes,20.8,1x4h,4.0,4.75,16.1089,16.1089
+16,224.0,One rule for everybody,P16,58,1.95,no,34.2,1x4h,4.0,4.75,89.2717,89.2717
+16,224.0,One rule for everybody,P17,94,1.26,no,30.5,1x4h,4.0,4.75,28.1025,28.1025
+16,224.0,One rule for everybody,P18,87,0.8,no,35.1,1x4h,4.0,4.75,9.9918,9.9918
+16,224.0,One rule for everybody,P19,85,2.68,no,24.0,1x4h,4.0,4.75,178.3098,178.3098
+16,224.0,One rule for everybody,P20,83,1.36,yes,10.5,1x4h,4.0,4.75,4.4615,4.4615
+16,224.0,One rule for everybody,P21,60,0.86,yes,20.7,1x4h,4.0,4.75,2.0774,2.0774
+16,224.0,One rule for everybody,P22,61,1.72,no,19.7,1x4h,4.0,4.75,24.4981,24.4981
+16,224.0,One rule for everybody,P23,95,1.84,yes,5.2,1x4h,4.0,4.75,2.8749,2.8749
+16,224.0,One rule for everybody,P24,92,1.6,no,35.9,1x4h,4.0,4.75,51.0906,51.0906
+16,224.0,One rule for everybody,P25,76,2.75,no,35.5,1x4h,4.0,4.75,372.0869,372.0869
+16,224.0,One rule for everybody,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.2044
+16,224.0,One rule for everybody,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.1509
+16,224.0,One rule for everybody,P28,47,2.0,no,29.3,1x4h,4.0,4.75,99.8711,99.8711
+16,224.0,One rule for everybody,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.7053
+16,224.0,One rule for everybody,P30,82,2.17,no,27.2,1x4h,4.0,4.75,138.8774,138.8774
+16,224.0,Priced plan,P01,102,2.81,yes,28.4,2x4.5h,9.0,10.5,3.1949,124.0018
+16,224.0,Priced plan,P02,112,1.8,no,21.9,2x4h,8.0,9.5,2.7707,20.0094
+16,224.0,Priced plan,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.1407
+16,224.0,Priced plan,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.9526
+16,224.0,Priced plan,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,1.5171
+16,224.0,Priced plan,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.6247
+16,224.0,Priced plan,P07,73,3.0,no,28.9,2x4.5h,9.0,10.5,6.4997,586.3305
+16,224.0,Priced plan,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.403
+16,224.0,Priced plan,P09,61,1.49,yes,25.7,2x3h,6.0,7.5,0.5152,11.0168
+16,224.0,Priced plan,P10,69,2.72,yes,21.3,2x3h,6.0,7.5,2.6433,22.9036
+16,224.0,Priced plan,P11,83,1.72,no,27.1,2x4h,8.0,9.5,2.2246,63.1984
+16,224.0,Priced plan,P12,89,2.25,no,32.0,2x4.5h,9.0,10.5,3.0808,160.8232
+16,224.0,Priced plan,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.5398
+16,224.0,Priced plan,P14,68,1.91,yes,26.5,2x3h,6.0,7.5,2.1802,27.5859
+16,224.0,Priced plan,P15,77,2.25,yes,20.8,2x4h,8.0,9.5,1.8776,16.1089
+16,224.0,Priced plan,P16,58,1.95,no,34.2,2x4h,8.0,9.5,2.822,89.2717
+16,224.0,Priced plan,P17,94,1.26,no,30.5,2x3h,6.0,7.5,3.0734,28.1025
+16,224.0,Priced plan,P18,87,0.8,no,35.1,2x3h,6.0,7.5,2.1561,9.9918
+16,224.0,Priced plan,P19,85,2.68,no,24.0,2x4.5h,9.0,10.5,4.8894,178.3098
+16,224.0,Priced plan,P20,83,1.36,yes,10.5,1x4h,4.0,4.75,4.4615,4.4615
+16,224.0,Priced plan,P21,60,0.86,yes,20.7,1x4h,4.0,4.75,2.0774,2.0774
+16,224.0,Priced plan,P22,61,1.72,no,19.7,2x4h,8.0,9.5,1.7581,24.4981
+16,224.0,Priced plan,P23,95,1.84,yes,5.2,1x4h,4.0,4.75,2.8749,2.8749
+16,224.0,Priced plan,P24,92,1.6,no,35.9,2x4h,8.0,9.5,1.9812,51.0906
+16,224.0,Priced plan,P25,76,2.75,no,35.5,2x4.5h,9.0,10.5,4.8861,372.0869
+16,224.0,Priced plan,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.2044
+16,224.0,Priced plan,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.1509
+16,224.0,Priced plan,P28,47,2.0,no,29.3,2x4.5h,9.0,10.5,4.2548,99.8711
+16,224.0,Priced plan,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.7053
+16,224.0,Priced plan,P30,82,2.17,no,27.2,2x4h,8.0,9.5,4.0765,138.8774
+16,224.0,Priced plan inside a floor,P01,102,2.81,yes,28.4,2x4.5h,9.0,10.5,3.1949,124.0018
+16,224.0,Priced plan inside a floor,P02,112,1.8,no,21.9,2x4h,8.0,9.5,2.7707,20.0094
+16,224.0,Priced plan inside a floor,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.1407
+16,224.0,Priced plan inside a floor,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.9526
+16,224.0,Priced plan inside a floor,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,1.5171
+16,224.0,Priced plan inside a floor,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.6247
+16,224.0,Priced plan inside a floor,P07,73,3.0,no,28.9,2x4.5h,9.0,10.5,6.4997,586.3305
+16,224.0,Priced plan inside a floor,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.403
+16,224.0,Priced plan inside a floor,P09,61,1.49,yes,25.7,2x3h,6.0,7.5,0.5152,11.0168
+16,224.0,Priced plan inside a floor,P10,69,2.72,yes,21.3,2x3h,6.0,7.5,2.6433,22.9036
+16,224.0,Priced plan inside a floor,P11,83,1.72,no,27.1,2x4h,8.0,9.5,2.2246,63.1984
+16,224.0,Priced plan inside a floor,P12,89,2.25,no,32.0,2x4.5h,9.0,10.5,3.0808,160.8232
+16,224.0,Priced plan inside a floor,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.5398
+16,224.0,Priced plan inside a floor,P14,68,1.91,yes,26.5,2x3h,6.0,7.5,2.1802,27.5859
+16,224.0,Priced plan inside a floor,P15,77,2.25,yes,20.8,2x4h,8.0,9.5,1.8776,16.1089
+16,224.0,Priced plan inside a floor,P16,58,1.95,no,34.2,2x4h,8.0,9.5,2.822,89.2717
+16,224.0,Priced plan inside a floor,P17,94,1.26,no,30.5,2x3h,6.0,7.5,3.0734,28.1025
+16,224.0,Priced plan inside a floor,P18,87,0.8,no,35.1,2x3h,6.0,7.5,2.1561,9.9918
+16,224.0,Priced plan inside a floor,P19,85,2.68,no,24.0,2x4.5h,9.0,10.5,4.8894,178.3098
+16,224.0,Priced plan inside a floor,P20,83,1.36,yes,10.5,1x4h,4.0,4.75,4.4615,4.4615
+16,224.0,Priced plan inside a floor,P21,60,0.86,yes,20.7,1x4h,4.0,4.75,2.0774,2.0774
+16,224.0,Priced plan inside a floor,P22,61,1.72,no,19.7,2x4h,8.0,9.5,1.7581,24.4981
+16,224.0,Priced plan inside a floor,P23,95,1.84,yes,5.2,1x4h,4.0,4.75,2.8749,2.8749
+16,224.0,Priced plan inside a floor,P24,92,1.6,no,35.9,2x4h,8.0,9.5,1.9812,51.0906
+16,224.0,Priced plan inside a floor,P25,76,2.75,no,35.5,2x4.5h,9.0,10.5,4.8861,372.0869
+16,224.0,Priced plan inside a floor,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.2044
+16,224.0,Priced plan inside a floor,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.1509
+16,224.0,Priced plan inside a floor,P28,47,2.0,no,29.3,2x4.5h,9.0,10.5,4.2548,99.8711
+16,224.0,Priced plan inside a floor,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.7053
+16,224.0,Priced plan inside a floor,P30,82,2.17,no,27.2,2x4h,8.0,9.5,4.0765,138.8774
+17,218.0,One rule for everybody,P01,102,2.81,yes,28.4,1x4h,4.0,4.75,124.0018,124.0018
+17,218.0,One rule for everybody,P02,112,1.8,no,21.9,1x4h,4.0,4.75,20.0094,20.0094
+17,218.0,One rule for everybody,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.1407
+17,218.0,One rule for everybody,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.9526
+17,218.0,One rule for everybody,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,1.5171
+17,218.0,One rule for everybody,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.6247
+17,218.0,One rule for everybody,P07,73,3.0,no,28.9,1x4h,4.0,4.75,586.3305,586.3305
+17,218.0,One rule for everybody,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.403
+17,218.0,One rule for everybody,P09,61,1.49,yes,25.7,1x4h,4.0,4.75,11.0168,11.0168
+17,218.0,One rule for everybody,P10,69,2.72,yes,21.3,1x4h,4.0,4.75,22.9036,22.9036
+17,218.0,One rule for everybody,P11,83,1.72,no,27.1,1x4h,4.0,4.75,63.1984,63.1984
+17,218.0,One rule for everybody,P12,89,2.25,no,32.0,1x4h,4.0,4.75,160.8232,160.8232
+17,218.0,One rule for everybody,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.5398
+17,218.0,One rule for everybody,P14,68,1.91,yes,26.5,1x4h,4.0,4.75,27.5859,27.5859
+17,218.0,One rule for everybody,P15,77,2.25,yes,20.8,1x4h,4.0,4.75,16.1089,16.1089
+17,218.0,One rule for everybody,P16,58,1.95,no,34.2,1x4h,4.0,4.75,89.2717,89.2717
+17,218.0,One rule for everybody,P17,94,1.26,no,30.5,1x4h,4.0,4.75,28.1025,28.1025
+17,218.0,One rule for everybody,P18,87,0.8,no,35.1,1x4h,4.0,4.75,9.9918,9.9918
+17,218.0,One rule for everybody,P19,85,2.68,no,24.0,1x4h,4.0,4.75,178.3098,178.3098
+17,218.0,One rule for everybody,P20,83,1.36,yes,10.5,1x4h,4.0,4.75,4.4615,4.4615
+17,218.0,One rule for everybody,P21,60,0.86,yes,20.7,1x4h,4.0,4.75,2.0774,2.0774
+17,218.0,One rule for everybody,P22,61,1.72,no,19.7,1x4h,4.0,4.75,24.4981,24.4981
+17,218.0,One rule for everybody,P23,95,1.84,yes,5.2,1x4h,4.0,4.75,2.8749,2.8749
+17,218.0,One rule for everybody,P24,92,1.6,no,35.9,1x4h,4.0,4.75,51.0906,51.0906
+17,218.0,One rule for everybody,P25,76,2.75,no,35.5,1x4h,4.0,4.75,372.0869,372.0869
+17,218.0,One rule for everybody,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.2044
+17,218.0,One rule for everybody,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.1509
+17,218.0,One rule for everybody,P28,47,2.0,no,29.3,1x4h,4.0,4.75,99.8711,99.8711
+17,218.0,One rule for everybody,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.7053
+17,218.0,One rule for everybody,P30,82,2.17,no,27.2,1x4h,4.0,4.75,138.8774,138.8774
+17,218.0,Priced plan,P01,102,2.81,yes,28.4,2x4h,8.0,9.5,4.7112,124.0018
+17,218.0,Priced plan,P02,112,1.8,no,21.9,2x4h,8.0,9.5,2.7707,20.0094
+17,218.0,Priced plan,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.1407
+17,218.0,Priced plan,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.9526
+17,218.0,Priced plan,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,1.5171
+17,218.0,Priced plan,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.6247
+17,218.0,Priced plan,P07,73,3.0,no,28.9,2x4.5h,9.0,10.5,6.4997,586.3305
+17,218.0,Priced plan,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.403
+17,218.0,Priced plan,P09,61,1.49,yes,25.7,2x3h,6.0,7.5,0.5152,11.0168
+17,218.0,Priced plan,P10,69,2.72,yes,21.3,2x3h,6.0,7.5,2.6433,22.9036
+17,218.0,Priced plan,P11,83,1.72,no,27.1,2x4h,8.0,9.5,2.2246,63.1984
+17,218.0,Priced plan,P12,89,2.25,no,32.0,2x4h,8.0,9.5,4.485,160.8232
+17,218.0,Priced plan,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.5398
+17,218.0,Priced plan,P14,68,1.91,yes,26.5,2x3h,6.0,7.5,2.1802,27.5859
+17,218.0,Priced plan,P15,77,2.25,yes,20.8,2x3h,6.0,7.5,4.8317,16.1089
+17,218.0,Priced plan,P16,58,1.95,no,34.2,2x4h,8.0,9.5,2.822,89.2717
+17,218.0,Priced plan,P17,94,1.26,no,30.5,2x3h,6.0,7.5,3.0734,28.1025
+17,218.0,Priced plan,P18,87,0.8,no,35.1,2x3h,6.0,7.5,2.1561,9.9918
+17,218.0,Priced plan,P19,85,2.68,no,24.0,2x4.5h,9.0,10.5,4.8894,178.3098
+17,218.0,Priced plan,P20,83,1.36,yes,10.5,1x4h,4.0,4.75,4.4615,4.4615
+17,218.0,Priced plan,P21,60,0.86,yes,20.7,1x4h,4.0,4.75,2.0774,2.0774
+17,218.0,Priced plan,P22,61,1.72,no,19.7,2x3h,6.0,7.5,4.4456,24.4981
+17,218.0,Priced plan,P23,95,1.84,yes,5.2,1x4h,4.0,4.75,2.8749,2.8749
+17,218.0,Priced plan,P24,92,1.6,no,35.9,2x4h,8.0,9.5,1.9812,51.0906
+17,218.0,Priced plan,P25,76,2.75,no,35.5,2x4.5h,9.0,10.5,4.8861,372.0869
+17,218.0,Priced plan,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.2044
+17,218.0,Priced plan,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.1509
+17,218.0,Priced plan,P28,47,2.0,no,29.3,2x4.5h,9.0,10.5,4.2548,99.8711
+17,218.0,Priced plan,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.7053
+17,218.0,Priced plan,P30,82,2.17,no,27.2,2x4h,8.0,9.5,4.0765,138.8774
+17,218.0,Priced plan inside a floor,P01,102,2.81,yes,28.4,2x4h,8.0,9.5,4.7112,124.0018
+17,218.0,Priced plan inside a floor,P02,112,1.8,no,21.9,2x4h,8.0,9.5,2.7707,20.0094
+17,218.0,Priced plan inside a floor,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.1407
+17,218.0,Priced plan inside a floor,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.9526
+17,218.0,Priced plan inside a floor,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,1.5171
+17,218.0,Priced plan inside a floor,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.6247
+17,218.0,Priced plan inside a floor,P07,73,3.0,no,28.9,2x4.5h,9.0,10.5,6.4997,586.3305
+17,218.0,Priced plan inside a floor,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.403
+17,218.0,Priced plan inside a floor,P09,61,1.49,yes,25.7,2x3h,6.0,7.5,0.5152,11.0168
+17,218.0,Priced plan inside a floor,P10,69,2.72,yes,21.3,2x3h,6.0,7.5,2.6433,22.9036
+17,218.0,Priced plan inside a floor,P11,83,1.72,no,27.1,2x4h,8.0,9.5,2.2246,63.1984
+17,218.0,Priced plan inside a floor,P12,89,2.25,no,32.0,2x4h,8.0,9.5,4.485,160.8232
+17,218.0,Priced plan inside a floor,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.5398
+17,218.0,Priced plan inside a floor,P14,68,1.91,yes,26.5,2x3h,6.0,7.5,2.1802,27.5859
+17,218.0,Priced plan inside a floor,P15,77,2.25,yes,20.8,2x3h,6.0,7.5,4.8317,16.1089
+17,218.0,Priced plan inside a floor,P16,58,1.95,no,34.2,2x4h,8.0,9.5,2.822,89.2717
+17,218.0,Priced plan inside a floor,P17,94,1.26,no,30.5,2x3h,6.0,7.5,3.0734,28.1025
+17,218.0,Priced plan inside a floor,P18,87,0.8,no,35.1,2x3h,6.0,7.5,2.1561,9.9918
+17,218.0,Priced plan inside a floor,P19,85,2.68,no,24.0,2x4.5h,9.0,10.5,4.8894,178.3098
+17,218.0,Priced plan inside a floor,P20,83,1.36,yes,10.5,1x4h,4.0,4.75,4.4615,4.4615
+17,218.0,Priced plan inside a floor,P21,60,0.86,yes,20.7,1x4h,4.0,4.75,2.0774,2.0774
+17,218.0,Priced plan inside a floor,P22,61,1.72,no,19.7,2x3h,6.0,7.5,4.4456,24.4981
+17,218.0,Priced plan inside a floor,P23,95,1.84,yes,5.2,1x4h,4.0,4.75,2.8749,2.8749
+17,218.0,Priced plan inside a floor,P24,92,1.6,no,35.9,2x4h,8.0,9.5,1.9812,51.0906
+17,218.0,Priced plan inside a floor,P25,76,2.75,no,35.5,2x4.5h,9.0,10.5,4.8861,372.0869
+17,218.0,Priced plan inside a floor,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.2044
+17,218.0,Priced plan inside a floor,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.1509
+17,218.0,Priced plan inside a floor,P28,47,2.0,no,29.3,2x4.5h,9.0,10.5,4.2548,99.8711
+17,218.0,Priced plan inside a floor,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.7053
+17,218.0,Priced plan inside a floor,P30,82,2.17,no,27.2,2x4h,8.0,9.5,4.0765,138.8774
+18,212.0,One rule for everybody,P01,102,2.81,yes,28.4,1x4h,4.0,4.75,124.0018,124.0018
+18,212.0,One rule for everybody,P02,112,1.8,no,21.9,1x4h,4.0,4.75,20.0094,20.0094
+18,212.0,One rule for everybody,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.1407
+18,212.0,One rule for everybody,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.9526
+18,212.0,One rule for everybody,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,1.5171
+18,212.0,One rule for everybody,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.6247
+18,212.0,One rule for everybody,P07,73,3.0,no,28.9,1x4h,4.0,4.75,586.3305,586.3305
+18,212.0,One rule for everybody,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.403
+18,212.0,One rule for everybody,P09,61,1.49,yes,25.7,1x4h,4.0,4.75,11.0168,11.0168
+18,212.0,One rule for everybody,P10,69,2.72,yes,21.3,1x4h,4.0,4.75,22.9036,22.9036
+18,212.0,One rule for everybody,P11,83,1.72,no,27.1,1x4h,4.0,4.75,63.1984,63.1984
+18,212.0,One rule for everybody,P12,89,2.25,no,32.0,1x4h,4.0,4.75,160.8232,160.8232
+18,212.0,One rule for everybody,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.5398
+18,212.0,One rule for everybody,P14,68,1.91,yes,26.5,1x4h,4.0,4.75,27.5859,27.5859
+18,212.0,One rule for everybody,P15,77,2.25,yes,20.8,1x4h,4.0,4.75,16.1089,16.1089
+18,212.0,One rule for everybody,P16,58,1.95,no,34.2,1x4h,4.0,4.75,89.2717,89.2717
+18,212.0,One rule for everybody,P17,94,1.26,no,30.5,1x4h,4.0,4.75,28.1025,28.1025
+18,212.0,One rule for everybody,P18,87,0.8,no,35.1,1x4h,4.0,4.75,9.9918,9.9918
+18,212.0,One rule for everybody,P19,85,2.68,no,24.0,1x4h,4.0,4.75,178.3098,178.3098
+18,212.0,One rule for everybody,P20,83,1.36,yes,10.5,1x4h,4.0,4.75,4.4615,4.4615
+18,212.0,One rule for everybody,P21,60,0.86,yes,20.7,1x4h,4.0,4.75,2.0774,2.0774
+18,212.0,One rule for everybody,P22,61,1.72,no,19.7,1x4h,4.0,4.75,24.4981,24.4981
+18,212.0,One rule for everybody,P23,95,1.84,yes,5.2,1x4h,4.0,4.75,2.8749,2.8749
+18,212.0,One rule for everybody,P24,92,1.6,no,35.9,1x4h,4.0,4.75,51.0906,51.0906
+18,212.0,One rule for everybody,P25,76,2.75,no,35.5,1x4h,4.0,4.75,372.0869,372.0869
+18,212.0,One rule for everybody,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.2044
+18,212.0,One rule for everybody,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.1509
+18,212.0,One rule for everybody,P28,47,2.0,no,29.3,1x4h,4.0,4.75,99.8711,99.8711
+18,212.0,One rule for everybody,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.7053
+18,212.0,One rule for everybody,P30,82,2.17,no,27.2,1x4h,4.0,4.75,138.8774,138.8774
+18,212.0,Priced plan,P01,102,2.81,yes,28.4,2x4h,8.0,9.5,4.7112,124.0018
+18,212.0,Priced plan,P02,112,1.8,no,21.9,2x3h,6.0,7.5,6.7122,20.0094
+18,212.0,Priced plan,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.1407
+18,212.0,Priced plan,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.9526
+18,212.0,Priced plan,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,1.5171
+18,212.0,Priced plan,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.6247
+18,212.0,Priced plan,P07,73,3.0,no,28.9,2x4.5h,9.0,10.5,6.4997,586.3305
+18,212.0,Priced plan,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.403
+18,212.0,Priced plan,P09,61,1.49,yes,25.7,2x3h,6.0,7.5,0.5152,11.0168
+18,212.0,Priced plan,P10,69,2.72,yes,21.3,2x3h,6.0,7.5,2.6433,22.9036
+18,212.0,Priced plan,P11,83,1.72,no,27.1,2x3h,6.0,7.5,5.883,63.1984
+18,212.0,Priced plan,P12,89,2.25,no,32.0,2x4h,8.0,9.5,4.485,160.8232
+18,212.0,Priced plan,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.5398
+18,212.0,Priced plan,P14,68,1.91,yes,26.5,2x3h,6.0,7.5,2.1802,27.5859
+18,212.0,Priced plan,P15,77,2.25,yes,20.8,2x3h,6.0,7.5,4.8317,16.1089
+18,212.0,Priced plan,P16,58,1.95,no,34.2,2x4h,8.0,9.5,2.822,89.2717
+18,212.0,Priced plan,P17,94,1.26,no,30.5,2x3h,6.0,7.5,3.0734,28.1025
+18,212.0,Priced plan,P18,87,0.8,no,35.1,2x3h,6.0,7.5,2.1561,9.9918
+18,212.0,Priced plan,P19,85,2.68,no,24.0,2x4h,8.0,9.5,7.3095,178.3098
+18,212.0,Priced plan,P20,83,1.36,yes,10.5,1x4h,4.0,4.75,4.4615,4.4615
+18,212.0,Priced plan,P21,60,0.86,yes,20.7,1x4h,4.0,4.75,2.0774,2.0774
+18,212.0,Priced plan,P22,61,1.72,no,19.7,2x3h,6.0,7.5,4.4456,24.4981
+18,212.0,Priced plan,P23,95,1.84,yes,5.2,1x4h,4.0,4.75,2.8749,2.8749
+18,212.0,Priced plan,P24,92,1.6,no,35.9,2x4h,8.0,9.5,1.9812,51.0906
+18,212.0,Priced plan,P25,76,2.75,no,35.5,2x4.5h,9.0,10.5,4.8861,372.0869
+18,212.0,Priced plan,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.2044
+18,212.0,Priced plan,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.1509
+18,212.0,Priced plan,P28,47,2.0,no,29.3,2x4h,8.0,9.5,6.6421,99.8711
+18,212.0,Priced plan,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.7053
+18,212.0,Priced plan,P30,82,2.17,no,27.2,2x4h,8.0,9.5,4.0765,138.8774
+18,212.0,Priced plan inside a floor,P01,102,2.81,yes,28.4,2x4h,8.0,9.5,4.7112,124.0018
+18,212.0,Priced plan inside a floor,P02,112,1.8,no,21.9,2x3h,6.0,7.5,6.7122,20.0094
+18,212.0,Priced plan inside a floor,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.1407
+18,212.0,Priced plan inside a floor,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.9526
+18,212.0,Priced plan inside a floor,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,1.5171
+18,212.0,Priced plan inside a floor,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.6247
+18,212.0,Priced plan inside a floor,P07,73,3.0,no,28.9,2x4.5h,9.0,10.5,6.4997,586.3305
+18,212.0,Priced plan inside a floor,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.403
+18,212.0,Priced plan inside a floor,P09,61,1.49,yes,25.7,2x3h,6.0,7.5,0.5152,11.0168
+18,212.0,Priced plan inside a floor,P10,69,2.72,yes,21.3,2x3h,6.0,7.5,2.6433,22.9036
+18,212.0,Priced plan inside a floor,P11,83,1.72,no,27.1,2x3h,6.0,7.5,5.883,63.1984
+18,212.0,Priced plan inside a floor,P12,89,2.25,no,32.0,2x4h,8.0,9.5,4.485,160.8232
+18,212.0,Priced plan inside a floor,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.5398
+18,212.0,Priced plan inside a floor,P14,68,1.91,yes,26.5,2x3h,6.0,7.5,2.1802,27.5859
+18,212.0,Priced plan inside a floor,P15,77,2.25,yes,20.8,2x3h,6.0,7.5,4.8317,16.1089
+18,212.0,Priced plan inside a floor,P16,58,1.95,no,34.2,2x4h,8.0,9.5,2.822,89.2717
+18,212.0,Priced plan inside a floor,P17,94,1.26,no,30.5,2x3h,6.0,7.5,3.0734,28.1025
+18,212.0,Priced plan inside a floor,P18,87,0.8,no,35.1,2x3h,6.0,7.5,2.1561,9.9918
+18,212.0,Priced plan inside a floor,P19,85,2.68,no,24.0,2x4h,8.0,9.5,7.3095,178.3098
+18,212.0,Priced plan inside a floor,P20,83,1.36,yes,10.5,1x4h,4.0,4.75,4.4615,4.4615
+18,212.0,Priced plan inside a floor,P21,60,0.86,yes,20.7,1x4h,4.0,4.75,2.0774,2.0774
+18,212.0,Priced plan inside a floor,P22,61,1.72,no,19.7,2x3h,6.0,7.5,4.4456,24.4981
+18,212.0,Priced plan inside a floor,P23,95,1.84,yes,5.2,1x4h,4.0,4.75,2.8749,2.8749
+18,212.0,Priced plan inside a floor,P24,92,1.6,no,35.9,2x4h,8.0,9.5,1.9812,51.0906
+18,212.0,Priced plan inside a floor,P25,76,2.75,no,35.5,2x4.5h,9.0,10.5,4.8861,372.0869
+18,212.0,Priced plan inside a floor,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.2044
+18,212.0,Priced plan inside a floor,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.1509
+18,212.0,Priced plan inside a floor,P28,47,2.0,no,29.3,2x4h,8.0,9.5,6.6421,99.8711
+18,212.0,Priced plan inside a floor,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.7053
+18,212.0,Priced plan inside a floor,P30,82,2.17,no,27.2,2x4h,8.0,9.5,4.0765,138.8774
+19,202.5,One rule for everybody,P01,102,2.81,yes,28.4,1x4h,4.0,4.75,124.0018,124.0018
+19,202.5,One rule for everybody,P02,112,1.8,no,21.9,1x4h,4.0,4.75,20.0094,20.0094
+19,202.5,One rule for everybody,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.1407
+19,202.5,One rule for everybody,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.9526
+19,202.5,One rule for everybody,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,1.5171
+19,202.5,One rule for everybody,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.6247
+19,202.5,One rule for everybody,P07,73,3.0,no,28.9,1x4h,4.0,4.75,586.3305,586.3305
+19,202.5,One rule for everybody,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.403
+19,202.5,One rule for everybody,P09,61,1.49,yes,25.7,1x4h,4.0,4.75,11.0168,11.0168
+19,202.5,One rule for everybody,P10,69,2.72,yes,21.3,1x4h,4.0,4.75,22.9036,22.9036
+19,202.5,One rule for everybody,P11,83,1.72,no,27.1,1x4h,4.0,4.75,63.1984,63.1984
+19,202.5,One rule for everybody,P12,89,2.25,no,32.0,1x4h,4.0,4.75,160.8232,160.8232
+19,202.5,One rule for everybody,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.5398
+19,202.5,One rule for everybody,P14,68,1.91,yes,26.5,1x4h,4.0,4.75,27.5859,27.5859
+19,202.5,One rule for everybody,P15,77,2.25,yes,20.8,1x4h,4.0,4.75,16.1089,16.1089
+19,202.5,One rule for everybody,P16,58,1.95,no,34.2,1x4h,4.0,4.75,89.2717,89.2717
+19,202.5,One rule for everybody,P17,94,1.26,no,30.5,1x4h,4.0,4.75,28.1025,28.1025
+19,202.5,One rule for everybody,P18,87,0.8,no,35.1,1x4h,4.0,4.75,9.9918,9.9918
+19,202.5,One rule for everybody,P19,85,2.68,no,24.0,1x4h,4.0,4.75,178.3098,178.3098
+19,202.5,One rule for everybody,P20,83,1.36,yes,10.5,1x4h,4.0,4.75,4.4615,4.4615
+19,202.5,One rule for everybody,P21,60,0.86,yes,20.7,1x4h,4.0,4.75,2.0774,2.0774
+19,202.5,One rule for everybody,P22,61,1.72,no,19.7,1x4h,4.0,4.75,24.4981,24.4981
+19,202.5,One rule for everybody,P23,95,1.84,yes,5.2,1x4h,4.0,4.75,2.8749,2.8749
+19,202.5,One rule for everybody,P24,92,1.6,no,35.9,1x4h,4.0,4.75,51.0906,51.0906
+19,202.5,One rule for everybody,P25,76,2.75,no,35.5,1x4h,4.0,4.75,372.0869,372.0869
+19,202.5,One rule for everybody,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.2044
+19,202.5,One rule for everybody,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.1509
+19,202.5,One rule for everybody,P28,47,2.0,no,29.3,1x4h,4.0,4.75,99.8711,99.8711
+19,202.5,One rule for everybody,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.7053
+19,202.5,One rule for everybody,P30,82,2.17,no,27.2,1x4h,4.0,4.75,138.8774,138.8774
+19,202.5,Priced plan,P01,102,2.81,yes,28.4,2x4h,8.0,9.5,4.7112,124.0018
+19,202.5,Priced plan,P02,112,1.8,no,21.9,2x3h,6.0,7.5,6.7122,20.0094
+19,202.5,Priced plan,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.1407
+19,202.5,Priced plan,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.9526
+19,202.5,Priced plan,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,1.5171
+19,202.5,Priced plan,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.6247
+19,202.5,Priced plan,P07,73,3.0,no,28.9,2x4h,8.0,9.5,9.9584,586.3305
+19,202.5,Priced plan,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.403
+19,202.5,Priced plan,P09,61,1.49,yes,25.7,1x4h,4.0,4.75,11.0168,11.0168
+19,202.5,Priced plan,P10,69,2.72,yes,21.3,2x3h,6.0,7.5,2.6433,22.9036
+19,202.5,Priced plan,P11,83,1.72,no,27.1,2x3h,6.0,7.5,5.883,63.1984
+19,202.5,Priced plan,P12,89,2.25,no,32.0,2x4h,8.0,9.5,4.485,160.8232
+19,202.5,Priced plan,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.5398
+19,202.5,Priced plan,P14,68,1.91,yes,26.5,2x3h,6.0,7.5,2.1802,27.5859
+19,202.5,Priced plan,P15,77,2.25,yes,20.8,2x3h,6.0,7.5,4.8317,16.1089
+19,202.5,Priced plan,P16,58,1.95,no,34.2,2x4h,8.0,9.5,2.822,89.2717
+19,202.5,Priced plan,P17,94,1.26,no,30.5,2x3h,6.0,7.5,3.0734,28.1025
+19,202.5,Priced plan,P18,87,0.8,no,35.1,1x4h,4.0,4.75,9.9918,9.9918
+19,202.5,Priced plan,P19,85,2.68,no,24.0,2x4h,8.0,9.5,7.3095,178.3098
+19,202.5,Priced plan,P20,83,1.36,yes,10.5,1x4h,4.0,4.75,4.4615,4.4615
+19,202.5,Priced plan,P21,60,0.86,yes,20.7,1x4h,4.0,4.75,2.0774,2.0774
+19,202.5,Priced plan,P22,61,1.72,no,19.7,2x3h,6.0,7.5,4.4456,24.4981
+19,202.5,Priced plan,P23,95,1.84,yes,5.2,1x4h,4.0,4.75,2.8749,2.8749
+19,202.5,Priced plan,P24,92,1.6,no,35.9,2x4h,8.0,9.5,1.9812,51.0906
+19,202.5,Priced plan,P25,76,2.75,no,35.5,2x4h,8.0,9.5,7.5659,372.0869
+19,202.5,Priced plan,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.2044
+19,202.5,Priced plan,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.1509
+19,202.5,Priced plan,P28,47,2.0,no,29.3,2x4h,8.0,9.5,6.6421,99.8711
+19,202.5,Priced plan,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.7053
+19,202.5,Priced plan,P30,82,2.17,no,27.2,2x3h,6.0,7.5,10.8959,138.8774
+19,202.5,Priced plan inside a floor,P01,102,2.81,yes,28.4,2x4h,8.0,9.5,4.7112,124.0018
+19,202.5,Priced plan inside a floor,P02,112,1.8,no,21.9,2x3h,6.0,7.5,6.7122,20.0094
+19,202.5,Priced plan inside a floor,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.1407
+19,202.5,Priced plan inside a floor,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.9526
+19,202.5,Priced plan inside a floor,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,1.5171
+19,202.5,Priced plan inside a floor,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.6247
+19,202.5,Priced plan inside a floor,P07,73,3.0,no,28.9,2x4h,8.0,9.5,9.9584,586.3305
+19,202.5,Priced plan inside a floor,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.403
+19,202.5,Priced plan inside a floor,P09,61,1.49,yes,25.7,1x4h,4.0,4.75,11.0168,11.0168
+19,202.5,Priced plan inside a floor,P10,69,2.72,yes,21.3,2x3h,6.0,7.5,2.6433,22.9036
+19,202.5,Priced plan inside a floor,P11,83,1.72,no,27.1,2x3h,6.0,7.5,5.883,63.1984
+19,202.5,Priced plan inside a floor,P12,89,2.25,no,32.0,2x4h,8.0,9.5,4.485,160.8232
+19,202.5,Priced plan inside a floor,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.5398
+19,202.5,Priced plan inside a floor,P14,68,1.91,yes,26.5,2x3h,6.0,7.5,2.1802,27.5859
+19,202.5,Priced plan inside a floor,P15,77,2.25,yes,20.8,2x3h,6.0,7.5,4.8317,16.1089
+19,202.5,Priced plan inside a floor,P16,58,1.95,no,34.2,2x4h,8.0,9.5,2.822,89.2717
+19,202.5,Priced plan inside a floor,P17,94,1.26,no,30.5,2x3h,6.0,7.5,3.0734,28.1025
+19,202.5,Priced plan inside a floor,P18,87,0.8,no,35.1,1x4h,4.0,4.75,9.9918,9.9918
+19,202.5,Priced plan inside a floor,P19,85,2.68,no,24.0,2x4h,8.0,9.5,7.3095,178.3098
+19,202.5,Priced plan inside a floor,P20,83,1.36,yes,10.5,1x4h,4.0,4.75,4.4615,4.4615
+19,202.5,Priced plan inside a floor,P21,60,0.86,yes,20.7,1x4h,4.0,4.75,2.0774,2.0774
+19,202.5,Priced plan inside a floor,P22,61,1.72,no,19.7,2x3h,6.0,7.5,4.4456,24.4981
+19,202.5,Priced plan inside a floor,P23,95,1.84,yes,5.2,1x4h,4.0,4.75,2.8749,2.8749
+19,202.5,Priced plan inside a floor,P24,92,1.6,no,35.9,2x4h,8.0,9.5,1.9812,51.0906
+19,202.5,Priced plan inside a floor,P25,76,2.75,no,35.5,2x4h,8.0,9.5,7.5659,372.0869
+19,202.5,Priced plan inside a floor,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.2044
+19,202.5,Priced plan inside a floor,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.1509
+19,202.5,Priced plan inside a floor,P28,47,2.0,no,29.3,2x4h,8.0,9.5,6.6421,99.8711
+19,202.5,Priced plan inside a floor,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.7053
+19,202.5,Priced plan inside a floor,P30,82,2.17,no,27.2,2x3h,6.0,7.5,10.8959,138.8774
+20,193.0,One rule for everybody,P01,102,2.81,yes,28.4,1x4h,4.0,4.75,124.0018,124.0018
+20,193.0,One rule for everybody,P02,112,1.8,no,21.9,1x4h,4.0,4.75,20.0094,20.0094
+20,193.0,One rule for everybody,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.1407
+20,193.0,One rule for everybody,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.9526
+20,193.0,One rule for everybody,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,1.5171
+20,193.0,One rule for everybody,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.6247
+20,193.0,One rule for everybody,P07,73,3.0,no,28.9,1x4h,4.0,4.75,586.3305,586.3305
+20,193.0,One rule for everybody,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.403
+20,193.0,One rule for everybody,P09,61,1.49,yes,25.7,1x4h,4.0,4.75,11.0168,11.0168
+20,193.0,One rule for everybody,P10,69,2.72,yes,21.3,1x4h,4.0,4.75,22.9036,22.9036
+20,193.0,One rule for everybody,P11,83,1.72,no,27.1,1x4h,4.0,4.75,63.1984,63.1984
+20,193.0,One rule for everybody,P12,89,2.25,no,32.0,1x4h,4.0,4.75,160.8232,160.8232
+20,193.0,One rule for everybody,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.5398
+20,193.0,One rule for everybody,P14,68,1.91,yes,26.5,1x4h,4.0,4.75,27.5859,27.5859
+20,193.0,One rule for everybody,P15,77,2.25,yes,20.8,1x4h,4.0,4.75,16.1089,16.1089
+20,193.0,One rule for everybody,P16,58,1.95,no,34.2,1x4h,4.0,4.75,89.2717,89.2717
+20,193.0,One rule for everybody,P17,94,1.26,no,30.5,1x4h,4.0,4.75,28.1025,28.1025
+20,193.0,One rule for everybody,P18,87,0.8,no,35.1,1x4h,4.0,4.75,9.9918,9.9918
+20,193.0,One rule for everybody,P19,85,2.68,no,24.0,1x4h,4.0,4.75,178.3098,178.3098
+20,193.0,One rule for everybody,P20,83,1.36,yes,10.5,1x4h,4.0,4.75,4.4615,4.4615
+20,193.0,One rule for everybody,P21,60,0.86,yes,20.7,1x4h,4.0,4.75,2.0774,2.0774
+20,193.0,One rule for everybody,P22,61,1.72,no,19.7,1x4h,4.0,4.75,24.4981,24.4981
+20,193.0,One rule for everybody,P23,95,1.84,yes,5.2,1x4h,4.0,4.75,2.8749,2.8749
+20,193.0,One rule for everybody,P24,92,1.6,no,35.9,1x4h,4.0,4.75,51.0906,51.0906
+20,193.0,One rule for everybody,P25,76,2.75,no,35.5,1x4h,4.0,4.75,372.0869,372.0869
+20,193.0,One rule for everybody,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.2044
+20,193.0,One rule for everybody,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.1509
+20,193.0,One rule for everybody,P28,47,2.0,no,29.3,1x4h,4.0,4.75,99.8711,99.8711
+20,193.0,One rule for everybody,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.7053
+20,193.0,One rule for everybody,P30,82,2.17,no,27.2,1x4h,4.0,4.75,138.8774,138.8774
+20,193.0,Priced plan,P01,102,2.81,yes,28.4,2x3h,6.0,7.5,13.173,124.0018
+20,193.0,Priced plan,P02,112,1.8,no,21.9,1x4h,4.0,4.75,20.0094,20.0094
+20,193.0,Priced plan,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.1407
+20,193.0,Priced plan,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.9526
+20,193.0,Priced plan,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,1.5171
+20,193.0,Priced plan,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.6247
+20,193.0,Priced plan,P07,73,3.0,no,28.9,2x4h,8.0,9.5,9.9584,586.3305
+20,193.0,Priced plan,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.403
+20,193.0,Priced plan,P09,61,1.49,yes,25.7,1x4h,4.0,4.75,11.0168,11.0168
+20,193.0,Priced plan,P10,69,2.72,yes,21.3,2x3h,6.0,7.5,2.6433,22.9036
+20,193.0,Priced plan,P11,83,1.72,no,27.1,2x3h,6.0,7.5,5.883,63.1984
+20,193.0,Priced plan,P12,89,2.25,no,32.0,2x3h,6.0,7.5,13.3244,160.8232
+20,193.0,Priced plan,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.5398
+20,193.0,Priced plan,P14,68,1.91,yes,26.5,2x3h,6.0,7.5,2.1802,27.5859
+20,193.0,Priced plan,P15,77,2.25,yes,20.8,1x4h,4.0,4.75,16.1089,16.1089
+20,193.0,Priced plan,P16,58,1.95,no,34.2,2x4h,8.0,9.5,2.822,89.2717
+20,193.0,Priced plan,P17,94,1.26,no,30.5,2x3h,6.0,7.5,3.0734,28.1025
+20,193.0,Priced plan,P18,87,0.8,no,35.1,1x4h,4.0,4.75,9.9918,9.9918
+20,193.0,Priced plan,P19,85,2.68,no,24.0,2x4h,8.0,9.5,7.3095,178.3098
+20,193.0,Priced plan,P20,83,1.36,yes,10.5,1x4h,4.0,4.75,4.4615,4.4615
+20,193.0,Priced plan,P21,60,0.86,yes,20.7,1x4h,4.0,4.75,2.0774,2.0774
+20,193.0,Priced plan,P22,61,1.72,no,19.7,2x3h,6.0,7.5,4.4456,24.4981
+20,193.0,Priced plan,P23,95,1.84,yes,5.2,1x4h,4.0,4.75,2.8749,2.8749
+20,193.0,Priced plan,P24,92,1.6,no,35.9,2x4h,8.0,9.5,1.9812,51.0906
+20,193.0,Priced plan,P25,76,2.75,no,35.5,2x4h,8.0,9.5,7.5659,372.0869
+20,193.0,Priced plan,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.2044
+20,193.0,Priced plan,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.1509
+20,193.0,Priced plan,P28,47,2.0,no,29.3,2x4h,8.0,9.5,6.6421,99.8711
+20,193.0,Priced plan,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.7053
+20,193.0,Priced plan,P30,82,2.17,no,27.2,2x3h,6.0,7.5,10.8959,138.8774
+20,193.0,Priced plan inside a floor,P01,102,2.81,yes,28.4,2x3h,6.0,7.5,13.173,124.0018
+20,193.0,Priced plan inside a floor,P02,112,1.8,no,21.9,2x3h,6.0,7.5,6.7122,20.0094
+20,193.0,Priced plan inside a floor,P03,59,0.68,yes,5.0,1x4h,4.0,4.75,0.1407,0.1407
+20,193.0,Priced plan inside a floor,P04,92,1.44,yes,14.7,1x4h,4.0,4.75,0.9526,0.9526
+20,193.0,Priced plan inside a floor,P05,110,1.13,yes,18.5,1x4h,4.0,4.75,1.5171,1.5171
+20,193.0,Priced plan inside a floor,P06,93,0.51,yes,15.3,1x4h,4.0,4.75,0.6247,0.6247
+20,193.0,Priced plan inside a floor,P07,73,3.0,no,28.9,2x4h,8.0,9.5,9.9584,586.3305
+20,193.0,Priced plan inside a floor,P08,95,1.19,yes,11.4,1x4h,4.0,4.75,0.403,0.403
+20,193.0,Priced plan inside a floor,P09,61,1.49,yes,25.7,1x4h,4.0,4.75,11.0168,11.0168
+20,193.0,Priced plan inside a floor,P10,69,2.72,yes,21.3,2x3h,6.0,7.5,2.6433,22.9036
+20,193.0,Priced plan inside a floor,P11,83,1.72,no,27.1,2x3h,6.0,7.5,5.883,63.1984
+20,193.0,Priced plan inside a floor,P12,89,2.25,no,32.0,2x3h,6.0,7.5,13.3244,160.8232
+20,193.0,Priced plan inside a floor,P13,65,1.58,yes,12.1,1x4h,4.0,4.75,0.5398,0.5398
+20,193.0,Priced plan inside a floor,P14,68,1.91,yes,26.5,2x3h,6.0,7.5,2.1802,27.5859
+20,193.0,Priced plan inside a floor,P15,77,2.25,yes,20.8,1x4h,4.0,4.75,16.1089,16.1089
+20,193.0,Priced plan inside a floor,P16,58,1.95,no,34.2,2x4h,8.0,9.5,2.822,89.2717
+20,193.0,Priced plan inside a floor,P17,94,1.26,no,30.5,2x3h,6.0,7.5,3.0734,28.1025
+20,193.0,Priced plan inside a floor,P18,87,0.8,no,35.1,1x4h,4.0,4.75,9.9918,9.9918
+20,193.0,Priced plan inside a floor,P19,85,2.68,no,24.0,2x4h,8.0,9.5,7.3095,178.3098
+20,193.0,Priced plan inside a floor,P20,83,1.36,yes,10.5,1x4h,4.0,4.75,4.4615,4.4615
+20,193.0,Priced plan inside a floor,P21,60,0.86,yes,20.7,1x4h,4.0,4.75,2.0774,2.0774
+20,193.0,Priced plan inside a floor,P22,61,1.72,no,19.7,2x3h,6.0,7.5,4.4456,24.4981
+20,193.0,Priced plan inside a floor,P23,95,1.84,yes,5.2,1x4h,4.0,4.75,2.8749,2.8749
+20,193.0,Priced plan inside a floor,P24,92,1.6,no,35.9,2x4h,8.0,9.5,1.9812,51.0906
+20,193.0,Priced plan inside a floor,P25,76,2.75,no,35.5,2x4h,8.0,9.5,7.5659,372.0869
+20,193.0,Priced plan inside a floor,P26,92,0.5,yes,16.3,1x4h,4.0,4.75,0.2044,0.2044
+20,193.0,Priced plan inside a floor,P27,98,0.95,yes,12.6,1x4h,4.0,4.75,0.1509,0.1509
+20,193.0,Priced plan inside a floor,P28,47,2.0,no,29.3,2x4h,8.0,9.5,6.6421,99.8711
+20,193.0,Priced plan inside a floor,P29,56,2.08,yes,18.2,1x4h,4.0,4.75,0.7053,0.7053
+20,193.0,Priced plan inside a floor,P30,82,2.17,no,27.2,2x3h,6.0,7.5,10.8959,138.8774

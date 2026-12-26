@@ -1,0 +1,56 @@
+chosen level
+CASE
+  WHEN Stations * Hours open * Days open >= 397.5 THEN 1
+  WHEN Stations * Hours open * Days open >= 392.8 THEN 2
+  WHEN Stations * Hours open * Days open >= 389.2 THEN 3
+  WHEN Stations * Hours open * Days open >= 388.5 THEN 4
+  WHEN Stations * Hours open * Days open >= 382.5 THEN 5
+  WHEN Stations * Hours open * Days open >= 379.2 THEN 6
+  WHEN Stations * Hours open * Days open >= 374.0 THEN 7
+  WHEN Stations * Hours open * Days open >= 347.2 THEN 8
+  WHEN Stations * Hours open * Days open >= 337.0 THEN 9
+  WHEN Stations * Hours open * Days open >= 329.8 THEN 10
+  WHEN Stations * Hours open * Days open >= 314.0 THEN 11
+  WHEN Stations * Hours open * Days open >= 299.2 THEN 12
+  WHEN Stations * Hours open * Days open >= 275.8 THEN 13
+  WHEN Stations * Hours open * Days open >= 262.8 THEN 14
+  WHEN Stations * Hours open * Days open >= 243.5 THEN 15
+  WHEN Stations * Hours open * Days open >= 224.0 THEN 16
+  WHEN Stations * Hours open * Days open >= 218.0 THEN 17
+  WHEN Stations * Hours open * Days open >= 212.0 THEN 18
+  WHEN Stations * Hours open * Days open >= 202.5 THEN 19
+  WHEN Stations * Hours open * Days open >= 193.0 THEN 20
+  ELSE 20
+END
+
+
+show this level  (filter the charts to yes)
+CASE WHEN step = (
+CASE
+  WHEN Stations * Hours open * Days open >= 397.5 THEN 1
+  WHEN Stations * Hours open * Days open >= 392.8 THEN 2
+  WHEN Stations * Hours open * Days open >= 389.2 THEN 3
+  WHEN Stations * Hours open * Days open >= 388.5 THEN 4
+  WHEN Stations * Hours open * Days open >= 382.5 THEN 5
+  WHEN Stations * Hours open * Days open >= 379.2 THEN 6
+  WHEN Stations * Hours open * Days open >= 374.0 THEN 7
+  WHEN Stations * Hours open * Days open >= 347.2 THEN 8
+  WHEN Stations * Hours open * Days open >= 337.0 THEN 9
+  WHEN Stations * Hours open * Days open >= 329.8 THEN 10
+  WHEN Stations * Hours open * Days open >= 314.0 THEN 11
+  WHEN Stations * Hours open * Days open >= 299.2 THEN 12
+  WHEN Stations * Hours open * Days open >= 275.8 THEN 13
+  WHEN Stations * Hours open * Days open >= 262.8 THEN 14
+  WHEN Stations * Hours open * Days open >= 243.5 THEN 15
+  WHEN Stations * Hours open * Days open >= 224.0 THEN 16
+  WHEN Stations * Hours open * Days open >= 218.0 THEN 17
+  WHEN Stations * Hours open * Days open >= 212.0 THEN 18
+  WHEN Stations * Hours open * Days open >= 202.5 THEN 19
+  WHEN Stations * Hours open * Days open >= 193.0 THEN 20
+  ELSE 20
+END
+) THEN "yes" ELSE "no" END
+
+
+station-hours the clinic has
+Stations * Hours open * Days open
