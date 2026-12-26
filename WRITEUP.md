@@ -243,8 +243,11 @@ each it takes.
    percent error, 45 percent survives. At 50 percent error the plan is worse than
    treating everyone the same. A clinic without current weights and potassiums should
    not do this.
-2. *Enough capacity.* Above about 90 percent of normal, the priced plan and the single
-   rule converge, because there is nothing to ration.
+2. *Enough capacity.* The proportional gain holds up when the shortage is mild, but the
+   stakes shrink. At full capacity the best single rule leaves 0.48 on the index and the
+   priced plan 0.10, an 80 percent cut but a small absolute one, against 1.97 and 0.74 at
+   70 percent capacity. The case for doing this rests on how much harm is on the table,
+   not on the percentage.
 3. *A different menu.* If the clinic cannot run four sessions a week for anyone, the
    margin falls, because a large part of the gain is moving fluid-loaded patients to
    shorter, more frequent sessions.
