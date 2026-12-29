@@ -53,4 +53,4 @@ Seed 20261227 throughout. Python 3.11, numpy 2.x.
 
 Every source is listed on the Sources and AI sheet of the workbook, with what is taken
 from it, and so is the use of AI.
-I used Claude Code to help write the code, mainly the user interface and parts of the backend. The core idea, the approach, and the design decisions were mine. The checks that the conclusion rests on are all rerunnable from this folder.
+I used Claude Code to help write the code, mainly the user interface and parts of the backend. The core idea, the approach, and the design decisions were mine. It was also used to help create the demo video, though the ideas in the video were mine. The checks that the conclusion rests on are all rerunnable from this folder.
