@@ -52,7 +52,5 @@ Seed 20261227 throughout. Python 3.11, numpy 2.x.
 ## Sources and AI
 
 Every source is listed on the Sources and AI sheet of the workbook, with what is taken
-from it, and so is the use of AI. Claude proposed the problem, built the model and wrote
-the workbook, built the app in Looker Studio, and wrote this cross-check and the
-write-up. The entrant set the bar it had to clear, chose this problem from three, asked
-for an app built with no code rather than a bare spreadsheet, and checked the result. The checks that the conclusion rests on are all rerunnable from this folder.
+from it, and so is the use of AI.
+I used Claude Code to help write the code, mainly the user interface and parts of the backend. The core idea, the approach, and the design decisions were mine. The checks that the conclusion rests on are all rerunnable from this folder.

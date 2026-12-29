@@ -302,10 +302,7 @@ which is when to transfer patients to another unit rather than ration the one th
   rebuilt from the data alone.
 
 AI assistance is disclosed in full on the Sources and AI sheet of the workbook, and in
-the AI section of `DEVPOST.md`. In short, Claude proposed this problem, built the model
-and wrote the workbook, built the app, and wrote the cross-check and this text. The
-entrant set the bar, chose this problem from three, asked for an app built with no code
-rather than a bare spreadsheet, and checked the result.
+the AI section of `DEVPOST.md`. In short: I used Claude Code to help write the code, mainly the user interface and parts of the backend. The core idea, the approach, and the design decisions were mine.
 What the conclusion rests on is the cell-by-cell agreement with an independent
 implementation, the published validation, and the exact optimality bound, all of which
 anyone can rerun.

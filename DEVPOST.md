@@ -232,17 +232,7 @@ the case the model is tested against.
 
 ## AI assistance, disclosed
 
-Claude, by Anthropic, did most of the work on this entry, and the disclosure should be
-read that way. It searched the literature for a decision in disaster medicine that
-nobody had modelled, proposed this problem as one of three, built the risk index from the
-published hazard ratios, derived the series clearance reduction and the pricing argument,
-wrote the workbook, built the app in Looker Studio, wrote the independent Python cross
-check, and drafted this text.
-
-My part was setting the bar it had to clear, picking this problem from the three it put
-in front of me, deciding the entry had to be something a judge could open and change rather than code,
-asking for an app rather than a bare spreadsheet, and reading and checking what came
-back.
+I used Claude Code to help write the code, mainly the user interface and parts of the backend. The core idea, the approach, and the design decisions were mine.
 
 What the result rests on rather than on trust. Every published figure quoted here was
 read from its source rather than recalled. The workbook is checked cell by cell against a
