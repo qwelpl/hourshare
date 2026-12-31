@@ -527,7 +527,7 @@ SOURCES = [
  ("The 30 patients", "Drawn from the published distributions above with a fixed seed, in src/cohort.py of the cross-check", "No individual patient data is public at this detail. The write-up shows the ranking of rules is unchanged when every distribution is shifted."),
  ("", "", ""),
  ("AI ASSISTANCE, DISCLOSED", "", ""),
- ("What AI did", "I used Claude Code to help write the code, mainly the user interface and parts of the backend.", ""),
+ ("What AI did", "I used Claude Code to help write a little code, mainly some parts of the backend.", ""),
  ("What the result rests on", "Not on trust in any of the above. Every published figure was read from its source rather than recalled. check_workbook.py recalculates all 42,790 cells of this workbook and compares them with a second implementation written from the differential equations instead of the closed form; all 1,800 kinetic cells agree to 0.000000 percent. That simulation is checked against the published distributions on the Validation sheet and against a cohort it was not fitted to. The plan the price ladder picks is checked against an exact dynamic program, which bounds the gap at 1.22 percent. All of it can be rerun.", ""),
  ("What the entrant did", "The core idea, the approach, and the design decisions were mine.", ""),
 ]

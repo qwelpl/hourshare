@@ -232,7 +232,7 @@ the case the model is tested against.
 
 ## AI assistance, disclosed
 
-I used Claude Code to help write the code, mainly the user interface and parts of the backend. The core idea, the approach, and the design decisions were mine. It was also used to help create the demo video, though the ideas in the video were mine.
+I used Claude Code to help write a little code, mainly some parts of the backend. The core idea, the approach, and the design decisions were mine. It was also used to help create the demo video, though the ideas in the video were mine.
 
 What the result rests on rather than on trust. Every published figure quoted here was
 read from its source rather than recalled. The workbook is checked cell by cell against a
